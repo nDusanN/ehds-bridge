@@ -1,0 +1,18 @@
+{
+  "dataset": "MIMIC-III demo v1.4 D_LABITEMS (items with LOINC ground truth)",
+  "llm_mode": "ollama",
+  "model": "qwen2.5:32b-instruct",
+  "items": 150,
+  "candidate_table_size": 584,
+  "retrieval_recall_at_k": 0.833,
+  "k": 20,
+  "answered_pct": 0.807,
+  "accuracy_overall": 0.753,
+  "precision_when_answered": 0.934,
+  "auto_bucket_pct": 0.793,
+  "precision_auto_bucket": 0.941,
+  "accuracy_when_gt_in_candidates": 0.904,
+  "guard_discards": 0,
+  "llm_calls": 150,
+  "seconds": 557.7
+}

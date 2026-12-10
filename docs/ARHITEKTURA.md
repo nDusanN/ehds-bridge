@@ -92,7 +92,23 @@ Orkestrator je **kontrolisan pipeline, a ne slobodan agent**: za svaku vrednost 
 
 ## 7. Test na stvarnim podacima
 
-<!--BENCH-->
+**Dataset:** [MIMIC-III demo v1.4](https://physionet.org/content/mimiciii-demo/1.4/) `D_LABITEMS.csv` je stvarni laboratorijski rečnik bolnice (753 stavke, od kojih 585 imaju LOINC kod koji su dodelili stručnjaci). To je baš naš problem: lokalni naziv testa → LOINC. Kandidati za pretragu: 584 LOINC koda sa zvaničnim nazivima sa tx.fhir.org (poslati su samo kodovi). Rezultati su u `benchmark/results/`.
+
+| Metrika | Mock (samo poređenje stringova) | **Qwen2.5-32B na RunPodu** (150 nasumičnih stavki) |
+|---|---|---|
+| Tačan kod među kandidatima (top 20) | 73 % → 84 % posle popravke rangiranja → **93,5 % hibridno (bge-m3)** | 83 % (leksičko) |
+| Odgovorio (nije rekao „ne znam“) | 11 % | 81 % |
+| **Preciznost kad odgovori** | 24 % | **93 %** |
+| Udeo sa sigurnošću ≥ 0.9 | 10 % | 79 % |
+| Preciznost tog dela | 22 % | 94 % |
+| Tačno kad je pravi kod među kandidatima | 4 % | **90 %** |
+| Ukupno tačno (sve stavke) | 3 % | 75 % |
+| Kodovi koje je čuvar odbacio | 0 | 0 (model nije izmišljao kodove) |
+
+**Pouke:**
+1. Usko grlo je **pronalaženje kandidata**, ne LLM. Kad je pravi kod među kandidatima, model pogodi u 90 % slučajeva. Hibridna pretraga podiže pokrivenost sa 83 % na 93,5 %, pa je očekivana ukupna tačnost oko 84 %. To je procena: run sa hibridnom pretragom i LLM-om nije urađen.
+2. Čak i deo sa sigurnošću ≥ 0.9 ima **6 % grešaka**. Zato je čovek u petlji obavezan, a masovna potvrda treba da ide uz nasumičnu kontrolu.
+3. Na 150 stavki model nijednom nije izmislio kod, a čuvar ostaje zaštita za slabije modele (mock je namerno izmislio kod za Brufen).
 
 ## 8. GDPR – šta zadovoljavamo, a šta ne
 
@@ -119,4 +135,18 @@ Orkestrator je **kontrolisan pipeline, a ne slobodan agent**: za svaku vrednost 
 
 Pretpostavke: proizvođač sa 30 bolnica; po bolnici 750 lab stavki (MIMIC ima 753), 1.500 lekova i 300 ostalih vrednosti; ručno 4 min po stavci plus 1 min kontrole; trošak inženjera €45/h; održavanje 4 h po bolnici mesečno ručno, a 0,5 h sa nama; horizont 3 godine.
 
-<!--ROI-->
+```
+Horizon 3 y, 30 sites, maintenance included
+Manual:       272 h/site, total    13495 h = EUR    607,275
+With us:  site1    62 h, site2+    46 h, total     2301 h = EUR    103,530
+Labour saved: 11,194 h = EUR 503,745  (83 %)
+Our price over 3 years: EUR 171,000
+Vendor net benefit: EUR 332,745; ROI = 1.9x; calendar time per new site ~8 days vs ~45 days (6 h/day)
+```
+Cena u ovom proračunu: platforma €15k godišnje, €1,5k uvođenje po bolnici, €900 godišnje po bolnici; udeo predloga sa sigurnošću ≥ 0.9 je 79 %, iz benchmarka.
+
+**Pouke:**
+- Po cenama koje sam prvo predložio (€30k platforma, €3k uvođenje, €2,4k godišnje po bolnici) neto korist je samo 0,2x, a bez održavanja čak negativna. **To ne bi niko platio.**
+- Po fer ceni (oko 1/3 uštede) proizvođač sa 30 bolnica štedi oko €320k neto za 3 godine (ROI ≈ 1,9x), a nova bolnica se uvodi za oko 9 dana umesto oko 45.
+- Za proizvođača sa 8 bolnica ROI je ≈ 0,9x, dakle slab. **Ciljni kupac je proizvođač sa 20+ instalacija.**
+- Pravi razlog za kupovinu nije ušteda sati, nego **pristup EU tržištu posle 2029.** i gotov dokaz za CE. Ušteda sati je racionalizacija za CFO-a.
