@@ -84,6 +84,11 @@ class Pipeline:
         decision = self.llm.decide(context, system, candidates)
         lk, guard_msg = guard(decision, candidates, system)
         conf = float(decision.get("confidence") or 0)
+        # deterministic plausibility check: LOINC property (mass vs moles) must fit the dominant source unit
+        if lk and target_resource == "Observation" and unit and lk.get("unit") and lk["unit"] != unit:
+            guard_msg = (f"unit mismatch: {lk['code']} expects {lk['unit']} but most source values are in {unit}; "
+                         f"check for a candidate with matching property")
+            decision["needs_human"] = True
         auto = lk is not None and conf >= config.AUTO_ACCEPT_THRESHOLD and not decision.get("needs_human")
         evidence = {"reasoning": decision.get("reasoning"), "candidates": candidates, "llm_raw": decision,
                     "guard": guard_msg, **(extra_evidence or {})}
