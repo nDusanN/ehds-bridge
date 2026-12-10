@@ -143,3 +143,21 @@ Najveći rizik je da zvuči kao „još jedan FHIR konverter“. Zato u svakoj r
 
 **„Šta je najteže i šta još gradite?“**
 > Mapiranje šeme kod proizvođača sa stotinama tabela. Na tome radimo sledeće, istim principom: AI predlaže, čovek potvrđuje.
+
+---
+
+## 5. Verzija za 3 minuta (deck „EHDS Bridge – pitch“, 9 slajdova, tekst je u beleškama govornika)
+
+| Slajd | Vreme | Šta |
+|---|---|---|
+| 1 Naslov | 0:00–0:08 | Pauza, bez predstavljanja |
+| 2 26. 3. 2029. | 0:08–0:25 | Rok iz uredbe |
+| 3 Problem | 0:25–0:45 | HBA1C / 2×1 / E119, puta svaka bolnica |
+| 4 Kupac | 0:45–1:05 | Proizvođač softvera, Hrvatska |
+| 5 Kako radi | 1:05–1:25 | 5 koraka |
+| 6 **18 → 0** | 1:25–2:15 | **Snimak proizvoda, 50 s** (kadrovi 2–6 iz scenarija gore) |
+| 7 Dokaz | 2:15–2:35 | 93 % / 90 % / 0 / 93,5 % |
+| 8 ROI | 2:35–2:50 | 83 %, 8 dana, €333k |
+| 9 Zatvaranje | 2:50–3:00 | „AI koji uči, pa se povuče.“ |
+
+**Format:** prezentacija uživo, sa **snimkom proizvoda ugrađenim na slajdu 6**. Ceo pitch kao video ne preporučujem: žiri boduje vas, a uživo deluje jače. Snimak je ujedno osiguranje ako demo uživo zakaže.
