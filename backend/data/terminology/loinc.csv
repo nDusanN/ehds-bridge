@@ -1,0 +1,26 @@
+code,display,synonyms,unit
+4548-4,Hemoglobin A1c/Hemoglobin.total in Blood,HbA1c|A1c|glikozilirani hemoglobin|glycated hemoglobin|hemoglobin a1c,%
+17856-6,Hemoglobin A1c/Hemoglobin.total in Blood by HPLC,HbA1c HPLC|A1c HPLC|glikozilirani hemoglobin HPLC,%
+59261-8,Hemoglobin A1c/Hemoglobin.total in Blood by IFCC protocol,HbA1c IFCC|A1c mmol/mol,mmol/mol
+2339-0,Glucose [Mass/volume] in Blood,glukoza krv|glucose blood|GLU|glikemija,mg/dL
+2345-7,Glucose [Mass/volume] in Serum or Plasma,glukoza serum|glucose serum plasma|GLU|glikemija,mg/dL
+15074-8,Glucose [Moles/volume] in Blood,glukoza krv|glucose blood moles|GLU|glikemija,mmol/L
+14749-6,Glucose [Moles/volume] in Serum or Plasma,glukoza serum|glucose serum plasma moles|GLU|glikemija|glukoza,mmol/L
+2160-0,Creatinine [Mass/volume] in Serum or Plasma,kreatinin|creatinine|KREA|CREA,mg/dL
+14682-9,Creatinine [Moles/volume] in Serum or Plasma,kreatinin|creatinine moles|KREA|CREA,umol/L
+33914-3,Glomerular filtration rate/1.73 sq M.predicted [Volume Rate/Area] in Serum or Plasma by Creatinine-based formula (MDRD),eGFR|GFR|klirens,mL/min/{1.73_m2}
+2093-3,Cholesterol [Mass/volume] in Serum or Plasma,holesterol|cholesterol|HOL,mg/dL
+14647-2,Cholesterol [Moles/volume] in Serum or Plasma,holesterol|cholesterol moles|HOL,mmol/L
+2571-8,Triglyceride [Mass/volume] in Serum or Plasma,trigliceridi|triglycerides|TG,mg/dL
+2085-9,Cholesterol in HDL [Mass/volume] in Serum or Plasma,HDL holesterol|HDL,mg/dL
+13457-7,Cholesterol in LDL [Mass/volume] in Serum or Plasma by calculation,LDL holesterol|LDL,mg/dL
+718-7,Hemoglobin [Mass/volume] in Blood,hemoglobin|HGB|Hb,g/dL
+6690-2,Leukocytes [#/volume] in Blood by Automated count,leukociti|WBC|LE,10*3/uL
+777-3,Platelets [#/volume] in Blood by Automated count,trombociti|PLT|TR,10*3/uL
+2823-3,Potassium [Moles/volume] in Serum or Plasma,kalijum|potassium|K,mmol/L
+2951-2,Sodium [Moles/volume] in Serum or Plasma,natrijum|sodium|NA,mmol/L
+1742-6,Alanine aminotransferase [Enzymatic activity/volume] in Serum or Plasma,ALT|SGPT,U/L
+1920-8,Aspartate aminotransferase [Enzymatic activity/volume] in Serum or Plasma,AST|SGOT,U/L
+3016-3,Thyrotropin [Units/volume] in Serum or Plasma,TSH|tireostimulirajuci hormon,m[IU]/L
+1988-5,C reactive protein [Mass/volume] in Serum or Plasma,CRP|C reaktivni protein,mg/L
+3094-0,Urea nitrogen [Mass/volume] in Serum or Plasma,urea|BUN|URE,mg/dL

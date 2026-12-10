@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+backend/data/bridge.sqlite
+backend/data/out/
+tools/*.jar
+.pytest_cache/

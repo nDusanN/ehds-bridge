@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>EHDS Bridge</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <span class="logo">⇄</span>
+      <div>
+        <div class="title">EHDS Bridge</div>
+        <div class="subtitle">Legacy HIS → HL7 FHIR IPS · learned deterministic rules</div>
+      </div>
+    </div>
+    <div id="status" class="status"></div>
+  </header>
+  <nav class="tabs" id="tabs">
+    <button data-tab="source" class="active">1 · Source</button>
+    <button data-tab="board">2 · Mapping board</button>
+    <button data-tab="review">3 · Review queue <span id="reviewCount" class="count"></span></button>
+    <button data-tab="output">4 · Output</button>
+    <button data-tab="compare">5 · Run comparison</button>
+    <button data-tab="report">6 · Conformity report</button>
+  </nav>
+  <main id="main"></main>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script src="app.js"></script>
+</body>
+</html>
