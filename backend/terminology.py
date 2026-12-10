@@ -71,9 +71,11 @@ def _score(query: str, row: dict, unit: str | None) -> float:
         tt = tokens(term)
         jacc = len(qt & tt) / len(qt | tt) if qt and tt else 0.0
         cover = len(qt & tt) / len(tt) if tt else 0.0
+        qcov = len(qt & tt) / len(qt) if qt else 0.0          # how much of the query the term explains
         ratio = SequenceMatcher(None, q, t).ratio()
         exact = 1.0 if q == t or any(x == t for x in qt) else 0.0
-        best = max(best, exact * 0.95, 0.5 * jacc + 0.3 * cover + 0.2 * ratio, ratio * 0.8)
+        best = max(best, exact * 0.95, 0.5 * jacc + 0.3 * cover + 0.2 * ratio, ratio * 0.8,
+                   0.55 * qcov + 0.25 * cover + 0.2 * ratio)
     if unit and row.get("unit"):
         if fold(unit) == fold(row["unit"]):
             best += 0.05
@@ -93,4 +95,20 @@ def search_terminology(system: str, text: str, k: int = 8, unit: str | None = No
             scored.append({"system": uri, "code": row["code"], "display": row["display"],
                            "unit": row.get("unit") or None, "score": s})
     scored.sort(key=lambda c: (-c["score"], c["code"]))
+    import vector_index
+    if vector_index.enabled():
+        rows = load(key)
+        try:
+            vec = vector_index.search(key, rows, text, k=max(k, 20))
+        except Exception:  # embedding service down -> lexical only
+            return scored[:k]
+        by_code = {c["code"]: c for c in scored}
+        merged = vector_index.rrf([c["code"] for c in scored[: max(k, 20)]], [c for c, _ in vec])
+        out = []
+        for code in merged[:k]:
+            c = by_code.get(code) or {"system": uri, "code": code, "display": rows[code]["display"],
+                                      "unit": rows[code].get("unit") or None, "score": 0.0}
+            c = dict(c, vector=round(dict(vec).get(code, 0.0), 3))
+            out.append(c)
+        return out
     return scored[:k]

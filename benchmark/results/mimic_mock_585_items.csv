@@ -1,0 +1,586 @@
+itemid,label,fluid,gt,gt_display,in_candidates,chosen,confidence,auto,guard_discarded,correct,reasoning
+51398,CD19,Other Body Fluid,17829-3,CD19 cells/cells in Body fluid,True,,0.2,False,False,False,No candidate is a clear match.
+50867,Amylase,Blood,1798-8,Amylase [Enzymatic activity/volume] in Serum or Plasma,False,,0.2,False,False,False,No candidate is a clear match.
+51503,Triple Phosphate Crystals,Urine,5814-9,Triple phosphate crystals [Presence] in Urine sediment by Light microscopy,True,,0.2,False,False,False,No candidate is a clear match.
+51132,Absolute CD8 Count,Blood,8138-0,Deprecated CD8 cells/100 cells in Blood,True,,0.2,False,False,False,No candidate is a clear match.
+51519,Yeast,Urine,5822-2,Yeast [#/area] in Urine sediment by Microscopy high power field,False,,0.2,False,False,False,No candidate is a clear match.
+51272,"Protein S, Antigen",Blood,27823-4,Protein S Ag actual/normal in Platelet poor plasma by Immunoassay,False,,0.2,False,False,False,No candidate is a clear match.
+51050,"Chloride, Pleural",Pleural,53627-6,Chloride [Moles/volume] in Pleural fluid,True,,0.2,False,False,False,No candidate is a clear match.
+51289,Serum Viscosity,Blood,3128-6,Viscosity of Serum,True,,0.2,False,False,False,No candidate is a clear match.
+51502,Trichomonas,Urine,32724-7,Trichomonas sp [Presence] in Urine by Light microscopy,True,,0.2,False,False,False,No candidate is a clear match.
+51190,CD59,Blood,17177-7,CD59 cells/cells in Blood,True,,0.2,False,False,False,No candidate is a clear match.
+51232,Hypersegmented Neutrophils,Blood,766-6,Neutrophils.hypersegmented [#/volume] in Blood by Manual count,True,,0.2,False,False,False,No candidate is a clear match.
+50820,pH,Blood,11558-4,pH of Blood,True,,0.2,False,False,False,No candidate is a clear match.
+51060,"Triglycerides, Pleural",Pleural,9619-8,Triglyceride [Mass/volume] in Pleural fluid,True,2571-8,0.96,True,False,False,"'Triglycerides, Pleural' matches 'Triglyceride [Mass/volume] in Serum or Plasma'."
+51352,Macrophage,Cerebrospinal Fluid (CSF),30426-1,Macrophages/Leukocytes in Cerebrospinal Fluid,True,,0.2,False,False,False,No candidate is a clear match.
+51264,Platelet Clumps,Blood,40741-1,Platelet clump [Presence] in Blood by Automated count,True,,0.2,False,False,False,No candidate is a clear match.
+51259,Other Cells,Blood,729-4,Leukocytes other [#/volume] in Blood by Manual count,False,,0.2,False,False,False,No candidate is a clear match.
+50836,"Amylase, Ascites",Ascites,1797-0,Amylase [Enzymatic activity/volume] in Peritoneal fluid,False,,0.2,False,False,False,No candidate is a clear match.
+50982,Sex Hormone Binding Globulin,Blood,2942-1,Sex hormone binding globulin [Mass/volume] in Serum or Plasma,True,,0.2,False,False,False,No candidate is a clear match.
+51522,PG,OTHER BODY FLUID,48785-0,Prostaglandin D2 [Mass/volume] in Body fluid,False,,0.2,False,False,False,No candidate is a clear match.
+51168,CD20,Blood,8119-0,CD20 cells/cells in Blood,True,,0.2,False,False,False,No candidate is a clear match.
+51356,Myelocytes,Cerebrospinal Fluid (CSF),30447-7,Myelocytes/Leukocytes in Cerebrospinal Fluid,True,,0.2,False,False,False,No candidate is a clear match.
+51345,Basophils,Cerebrospinal Fluid (CSF),30374-3,Basophils/Leukocytes in Cerebrospinal Fluid,True,,0.2,False,False,False,No candidate is a clear match.
+51144,Bands,Blood,763-3,Band form neutrophils [#/volume] in Blood by Manual count,False,,0.2,False,False,False,No candidate is a clear match.
+50885,"Bilirubin, Total",Blood,1975-2,Bilirubin.total [Mass/volume] in Serum or Plasma,True,,0.2,False,False,False,No candidate is a clear match.
+51432,Myelocytes,Other Body Fluid,17800-4,Myelocytes/Leukocytes in Body fluid,True,,0.2,False,False,False,No candidate is a clear match.
+51143,Atypical Lymphocytes,Blood,733-6,Variant lymphocytes [Presence] in Blood by Light microscopy,False,,0.2,False,False,False,No candidate is a clear match.
+51439,"WBC, Other Fluid",Other Body Fluid,26466-3,Leukocytes [#/volume] in Body fluid,False,6690-2,0.96,True,False,False,"'WBC, Other Fluid' matches 'Leukocytes [#/volume] in Blood by Automated count'."
+51070,"Albumin/Creatinine, Urine",Urine,14958-3,Microalbumin/Creatinine [Mass Ratio] in 24 hour Urine,True,2160-0,0.96,True,False,False,"'Albumin/Creatinine, Urine' matches 'Creatinine [Mass/volume] in Serum or Plasma'."
+51015,"Lactate Dehydrogenase, CSF",Cerebrospinal Fluid (CSF),2528-8,Lactate dehydrogenase [Enzymatic activity/volume] in Cerebrospinal Fluid,True,,0.2,False,False,False,No candidate is a clear match.
+50974,Prostate Specific Antigen,Blood,2857-1,Prostate specific Ag [Mass/volume] in Serum or Plasma,True,,0.2,False,False,False,No candidate is a clear match.
+51359,Plasma,Cerebrospinal Fluid (CSF),47413-0,Plasma cells/Leukocytes in Cerebrospinal Fluid,True,,0.2,False,False,False,No candidate is a clear match.
+51218,Granulocyte Count,Blood,30394-1,Granulocytes [#/volume] in Blood,True,,0.2,False,False,False,No candidate is a clear match.
+51487,Nitrite,Urine,5802-4,Nitrite [Presence] in Urine by Test strip,True,,0.2,False,False,False,No candidate is a clear match.
+51512,Urine Mucous,Urine,8247-9,Mucus [Presence] in Urine sediment by Light microscopy,False,,0.2,False,False,False,No candidate is a clear match.
+51196,D-Dimer,Blood,48065-7,Fibrin D-dimer FEU [Mass/volume] in Platelet poor plasma,False,,0.2,False,False,False,No candidate is a clear match.
+50804,Calculated Total CO2,Blood,34728-6,"Carbon dioxide, total [Moles/volume] in Blood by calculation",False,,0.2,False,False,False,No candidate is a clear match.
+51408,CD4,Other Body Fluid,17822-8,CD3+CD4+ (T4 helper) cells/cells in Body fluid,False,,0.2,False,False,False,No candidate is a clear match.
+50854,Absolute A1c,Blood,4548-4,Hemoglobin A1c/Hemoglobin.total in Blood,True,4548-4,0.96,True,False,True,'Absolute A1c' matches 'Hemoglobin A1c/Hemoglobin.total in Blood'.
+50912,Creatinine,Blood,2160-0,Creatinine [Mass/volume] in Serum or Plasma,True,2160-0,0.96,True,False,True,'Creatinine' matches 'Creatinine [Mass/volume] in Serum or Plasma'.
+51465,Bilirubin Crystals,Urine,5771-1,Bilirubin crystals [Presence] in Urine sediment by Light microscopy,True,,0.2,False,False,False,No candidate is a clear match.
+51030,"Chloride, Body Fluid",Other Body Fluid,2072-7,Chloride [Moles/volume] in Body fluid,True,,0.2,False,False,False,No candidate is a clear match.
+51317,CD23,Bone Marrow,51268-1,CD23 cells/cells in Bone marrow,True,,0.2,False,False,False,No candidate is a clear match.
+51460,"Blood, Occult",Stool,2335-8,Hemoglobin [Presence] in Stool from gastrointestinal,False,,0.2,False,False,False,No candidate is a clear match.
+51343,Atypical Lymphocytes,Cerebrospinal Fluid (CSF),30416-2,Variant lymphocytes/Leukocytes in Cerebrospinal Fluid,True,,0.2,False,False,False,No candidate is a clear match.
+50998,Transferrin,Blood,2500-7,Iron binding capacity [Mass/volume] in Serum or Plasma,False,,0.2,False,False,False,No candidate is a clear match.
+51480,Hematocrit,Urine,17809-5,Hematocrit [Volume Fraction] of Urine by calculation,False,,0.2,False,False,False,No candidate is a clear match.
+51492,Protein,Urine,5804-0,Protein [Mass/volume] in Urine by Test strip,False,,0.2,False,False,False,No candidate is a clear match.
+51074,"Barbiturate Screen, Urine",Urine,3377-9,Barbiturates [Presence] in Urine,True,,0.2,False,False,False,No candidate is a clear match.
+51416,CD7,Other Body Fluid,57425-1,CD7 cells/cells in Body fluid,True,,0.2,False,False,False,No candidate is a clear match.
+51067,24 hr Creatinine,Urine,2162-6,Creatinine [Mass/time] in 24 hour Urine,True,2160-0,0.96,True,False,False,'24 hr Creatinine' matches 'Creatinine [Mass/volume] in Serum or Plasma'.
+51501,Transitional Epithelial Cells,Urine,30089-7,Transitional cells [#/area] in Urine sediment by Microscopy high power field,False,,0.2,False,False,False,No candidate is a clear match.
+51379,Monocytes,Joint Fluid,17835-0,Monocytes/Leukocytes in Synovial fluid,True,,0.2,False,False,False,No candidate is a clear match.
+50894,Calculated Free Testosterone,Blood,2991-8,Testosterone Free [Mass/volume] in Serum or Plasma,False,,0.2,False,False,False,No candidate is a clear match.
+51515,Waxy Casts,Urine,5819-8,Waxy casts [#/area] in Urine sediment by Microscopy low power field,False,,0.2,False,False,False,No candidate is a clear match.
+51117,Macrophage,Ascites,40517-5,Macrophages/Leukocytes in Peritoneal fluid by Manual count,False,,0.2,False,False,False,No candidate is a clear match.
+51240,Large Platelets,Blood,34167-7,Platelets Large [Presence] in Blood by Automated count,False,,0.2,False,False,False,No candidate is a clear match.
+51255,Myelocytes,Blood,26498-6,Myelocytes/Leukocytes in Blood,True,,0.2,False,False,False,No candidate is a clear match.
+50815,O2 Flow,Blood,3151-8,Inhaled oxygen flow rate,False,,0.2,False,False,False,No candidate is a clear match.
+51152,CD10,Blood,8107-5,CD10 cells/cells in Blood,True,,0.2,False,False,False,No candidate is a clear match.
+51131,Absolute CD4 Count,Blood,8128-1,Deprecated CD4 cells/100 cells in Blood,True,,0.2,False,False,False,No candidate is a clear match.
+51034,"Glucose, Body Fluid",Other Body Fluid,2344-0,Glucose [Mass/volume] in Body fluid,True,,0.2,False,False,False,No candidate is a clear match.
+51351,Lymphs,Cerebrospinal Fluid (CSF),26479-6,Lymphocytes/Leukocytes in Cerebrospinal Fluid,True,,0.2,False,False,False,No candidate is a clear match.
+51172,CD23,Blood,14018-6,CD23 cells/cells in Blood,True,,0.2,False,False,False,No candidate is a clear match.
+51028,"Bilirubin, Total, Body Fluid",Other Body Fluid,1974-5,Bilirubin.total [Mass/volume] in Body fluid,True,,0.2,False,False,False,No candidate is a clear match.
+50839,"Chloride, Ascites",Ascites,33366-6,Chloride [Moles/volume] in Peritoneal fluid,True,,0.2,False,False,False,No candidate is a clear match.
+50995,"Thyroxine (T4), Free",Blood,3024-7,Thyroxine (T4) free [Mass/volume] in Serum or Plasma,True,,0.2,False,False,False,No candidate is a clear match.
+51180,"CD4 Cells, Percent",Blood,8127-3,Deprecated CD4 cells [#/volume] in Blood,False,,0.2,False,False,False,No candidate is a clear match.
+51148,Blasts,Blood,708-8,Blasts [#/volume] in Blood by Manual count,False,,0.2,False,False,False,No candidate is a clear match.
+50829,Fluid Type,Other Body Fluid,14725-6,[Type] of Body fluid,True,,0.2,False,False,False,No candidate is a clear match.
+51357,NRBC,Cerebrospinal Fluid (CSF),48778-5,Nucleated erythrocytes/Cells in Cerebrospinal Fluid,True,,0.2,False,False,False,No candidate is a clear match.
+50993,Thyroid Stimulating Hormone,Blood,3016-3,Thyrotropin [Units/volume] in Serum or Plasma,True,,0.2,False,False,False,No candidate is a clear match.
+50844,"Lipase, Ascites",Ascites,32722-1,Lipase [Enzymatic activity/volume] in Peritoneal fluid,False,,0.2,False,False,False,No candidate is a clear match.
+51202,Factor II,Blood,3289-6,Prothrombin activity actual/normal in Platelet poor plasma by Coagulation assay,False,,0.2,False,False,False,No candidate is a clear match.
+51047,"Amylase, Pleural",Pleural,1796-2,Amylase [Enzymatic activity/volume] in Pleural fluid,True,,0.2,False,False,False,No candidate is a clear match.
+50967,Phenytoin,Blood,3967-7,Phenytoin [Presence] in Serum or Plasma,False,,0.2,False,False,False,No candidate is a clear match.
+51007,Uric Acid,Blood,3084-1,Urate [Mass/volume] in Serum or Plasma,False,,0.2,False,False,False,No candidate is a clear match.
+51059,"Total Protein, Pleural",Pleural,2882-9,Protein [Mass/volume] in Pleural fluid,True,,0.2,False,False,False,No candidate is a clear match.
+51219,H/O Smear,Blood,38924-7,TBX5 gene mutations found [Identifier] in Blood or Tissue by Targeted gene mutation analysis Nominal,False,,0.2,False,False,False,No candidate is a clear match.
+51337,HLA-DR,Bone Marrow,51380-4,HLA-DR+ cells/cells in Bone marrow,True,,0.2,False,False,False,No candidate is a clear match.
+50911,"Creatine Kinase, MB Isoenzyme",Blood,6773-6,Deprecated Creatine kinase.MB,True,,0.2,False,False,False,No candidate is a clear match.
+50824,"Sodium, Whole Blood",Blood,2947-0,Sodium [Moles/volume] in Blood,True,2951-2,0.96,True,False,False,"'Sodium, Whole Blood' matches 'Sodium [Moles/volume] in Serum or Plasma'."
+51429,Mesothelial cells,Other Body Fluid,28544-5,Mesothelial cells/Leukocytes in Body fluid,True,,0.2,False,False,False,No candidate is a clear match.
+51078,"Chloride, Urine",Urine,2078-4,Chloride [Moles/volume] in Urine,True,,0.2,False,False,False,No candidate is a clear match.
+50968,"Phenytoin, Free",Blood,3969-3,Phenytoin Free [Mass/volume] in Serum or Plasma,True,,0.2,False,False,False,No candidate is a clear match.
+50806,"Chloride, Whole Blood",Blood,2069-3,Chloride [Moles/volume] in Blood,True,,0.2,False,False,False,No candidate is a clear match.
+50965,Parathyroid Hormone,Blood,2731-8,Parathyrin.intact [Mass/volume] in Serum or Plasma,False,,0.2,False,False,False,No candidate is a clear match.
+51138,Anticardiolipin Antibody IgG,Blood,8065-5,Cardiolipin IgG Ab [Units/volume] in Serum or Plasma,True,,0.2,False,False,False,No candidate is a clear match.
+51046,"Albumin, Pleural",Pleural,1748-3,Albumin [Mass/volume] in Pleural fluid,True,,0.2,False,False,False,No candidate is a clear match.
+51301,White Blood Cells,Blood,804-5,Leukocytes [#/volume] in Blood by Manual count,False,,0.2,False,False,False,No candidate is a clear match.
+51296,Teardrop Cells,Blood,7791-7,Dacrocytes [Presence] in Blood by Light microscopy,False,,0.2,False,False,False,No candidate is a clear match.
+51274,PT,Blood,5902-2,Prothrombin time (PT),False,,0.2,False,False,False,No candidate is a clear match.
+51159,CD15,Blood,17117-3,CD15 cells/cells in Blood,True,,0.2,False,False,False,No candidate is a clear match.
+51469,Calcium Oxalate Crystals,Urine,5774-5,Calcium oxalate crystals [Presence] in Urine sediment by Light microscopy,True,,0.2,False,False,False,No candidate is a clear match.
+51304,CD103,Bone Marrow,51221-0,CD103 cells/cells in Bone marrow,True,,0.2,False,False,False,No candidate is a clear match.
+51420,FMC-7,Other Body Fluid,57428-5,FMC7 cells/cells in Body fluid,True,,0.2,False,False,False,No candidate is a clear match.
+50810,"Hematocrit, Calculated",Blood,20570-8,Hematocrit [Volume Fraction] of Blood by calculation,True,,0.2,False,False,False,No candidate is a clear match.
+51284,"Reticulocyte Count, Manual",Blood,31112-6,Reticulocytes/Erythrocytes in Blood by Manual,True,,0.2,False,False,False,No candidate is a clear match.
+51246,Macrocytes,Blood,738-5,Macrocytes [Presence] in Blood by Light microscopy,False,,0.2,False,False,False,No candidate is a clear match.
+51037,"Magnesium, Body Fluid",Other Body Fluid,29365-4,Magnesium [Mass/volume] in Body fluid,True,,0.2,False,False,False,No candidate is a clear match.
+51454,Plasma Cells,Pleural,40522-5,Plasma cells/Leukocytes in Pleural fluid by Manual count,True,,0.2,False,False,False,No candidate is a clear match.
+51390,CD117,Other Body Fluid,42867-2,CD117 cells/cells in Body fluid,True,,0.2,False,False,False,No candidate is a clear match.
+50980,Rheumatoid Factor,Blood,6928-6,Rheumatoid factor [Units/volume] in Serum by Immunoassay,True,,0.2,False,False,False,No candidate is a clear match.
+51326,CD5,Bone Marrow,35640-2,CD5 cells/cells in Bone marrow,True,,0.2,False,False,False,No candidate is a clear match.
+51288,Sedimentation Rate,Blood,4537-7,Erythrocyte [Sedimentation Rate] in Blood by Westergren method,True,,0.2,False,False,False,No candidate is a clear match.
+50811,Hemoglobin,Blood,718-7,Hemoglobin [Mass/volume] in Blood,True,718-7,0.96,True,False,True,'Hemoglobin' matches 'Hemoglobin [Mass/volume] in Blood'.
+50950,Immunoglobulin G,Blood,2465-3,IgG [Mass/volume] in Serum or Plasma,False,,0.2,False,False,False,No candidate is a clear match.
+50978,Rapamycin,Blood,29247-4,Sirolimus [Mass/volume] in Blood,False,,0.2,False,False,False,No candidate is a clear match.
+51508,Urine Color,Urine,5778-6,Color of Urine,True,,0.2,False,False,False,No candidate is a clear match.
+51160,CD16/56,Blood,18267-5,CD16+CD56+ cells/cells in Blood,True,,0.2,False,False,False,No candidate is a clear match.
+51363,"WBC, CSF",Cerebrospinal Fluid (CSF),26465-5,Leukocytes [#/volume] in Cerebrospinal Fluid,True,6690-2,0.96,True,False,False,"'WBC, CSF' matches 'Leukocytes [#/volume] in Blood by Automated count'."
+51000,Triglycerides,Blood,1644-4,Triglyceride [Mass/volume] in Serum or Plasma --12 hours fasting,False,2571-8,0.96,True,False,False,'Triglycerides' matches 'Triglyceride [Mass/volume] in Serum or Plasma'.
+51435,Plasma,Other Body Fluid,17803-8,Plasma cells/Leukocytes in Body fluid,True,,0.2,False,False,False,No candidate is a clear match.
+51250,MCV,Blood,787-2,MCV [Entitic mean volume] in Red Blood Cells by Automated count,False,,0.2,False,False,False,No candidate is a clear match.
+50906,"Cholesterol, LDL, Measured",Blood,18262-6,Cholesterol in LDL [Mass/volume] in Serum or Plasma by Direct assay,False,13457-7,0.81,False,False,False,"'Cholesterol, LDL, Measured' matches 'Cholesterol in LDL [Mass/volume] in Serum or Plasma by calculation' but another candidate is equally close."
+51032,"Creatinine, Body Fluid",Other Body Fluid,12190-5,Creatinine [Mass/volume] in Body fluid,True,2160-0,0.96,True,False,False,"'Creatinine, Body Fluid' matches 'Creatinine [Mass/volume] in Serum or Plasma'."
+51407,CD38,Other Body Fluid,51299-6,CD38 cells/cells in Body fluid,True,,0.2,False,False,False,No candidate is a clear match.
+51147,Bite Cells,Blood,10371-3,Bite cells [Presence] in Blood by Light microscopy,False,,0.2,False,False,False,No candidate is a clear match.
+50881,Beta-2 Microglobulin,Blood,32731-2,Beta 2 globulin [Mass/volume] in Serum or Plasma by Electrophoresis,False,,0.2,False,False,False,No candidate is a clear match.
+50822,"Potassium, Whole Blood",Blood,6298-4,Potassium [Moles/volume] in Blood,True,2823-3,0.96,True,False,False,"'Potassium, Whole Blood' matches 'Potassium [Moles/volume] in Serum or Plasma'."
+51027,"Bicarbonate, Other Fluid",Other Body Fluid,11211-0,"Carbon dioxide, total [Moles/volume] in Body fluid",True,,0.2,False,False,False,No candidate is a clear match.
+50952,Iron,Blood,2498-4,Iron [Mass/volume] in Serum or Plasma,False,,0.2,False,False,False,No candidate is a clear match.
+51384,"WBC, Joint Fluid",Joint Fluid,26469-7,Leukocytes [#/volume] in Synovial fluid,False,6690-2,0.96,True,False,False,"'WBC, Joint Fluid' matches 'Leukocytes [#/volume] in Blood by Automated count'."
+51387,Basophils,Other Body Fluid,28543-7,Basophils/Leukocytes in Body fluid,True,,0.2,False,False,False,No candidate is a clear match.
+51181,CD4/CD8 Ratio,Blood,8129-9,Deprecated CD4 cells/CD8 Cells [# Ratio] in Blood,True,,0.2,False,False,False,No candidate is a clear match.
+51118,Mesothelial Cell,Ascites,30432-9,Mesothelial cells/Leukocytes in Peritoneal fluid,True,,0.2,False,False,False,No candidate is a clear match.
+51154,CD117,Blood,17107-4,CD117 cells/cells in Blood,True,,0.2,False,False,False,No candidate is a clear match.
+51279,Red Blood Cells,Blood,789-8,Erythrocytes [#/volume] in Blood by Automated count,False,,0.2,False,False,False,No candidate is a clear match.
+51419,Eosinophils,Other Body Fluid,26452-3,Eosinophils/Leukocytes in Body fluid,True,,0.2,False,False,False,No candidate is a clear match.
+51461,Ammonium Biurate,Urine,12454-5,Urate crystals amorphous [Presence] in Urine sediment by Light microscopy,False,,0.2,False,False,False,No candidate is a clear match.
+51293,Sugar Water Test,Blood,12260-6,Sucrose hemolysis [Presence] of Red Blood Cells,False,,0.2,False,False,False,No candidate is a clear match.
+51061,"Bicarbonate, Stool",Stool,14040-0,"Carbon dioxide, total [Moles/volume] in Stool",False,,0.2,False,False,False,No candidate is a clear match.
+50882,Bicarbonate,Blood,1963-8,Bicarbonate [Moles/volume] in Serum or Plasma,True,,0.2,False,False,False,No candidate is a clear match.
+51108,Urine Volume,Urine,28009-9,Volume of Urine,True,,0.2,False,False,False,No candidate is a clear match.
+50826,Tidal Volume,Blood,20112-9,Tidal volume setting Ventilator,True,,0.2,False,False,False,No candidate is a clear match.
+51277,RDW,Blood,788-0,Erythrocyte [DistWidth] in Blood by Automated count,False,,0.2,False,False,False,No candidate is a clear match.
+50871,Anti-Mitochondrial Antibody,Blood,14236-4,Mitochondria Ab [Presence] in Serum,True,,0.2,False,False,False,No candidate is a clear match.
+50835,"Albumin, Ascites",Ascites,1749-1,Albumin [Mass/volume] in Peritoneal fluid,True,,0.2,False,False,False,No candidate is a clear match.
+51476,Epithelial Cells,Urine,5787-7,Epithelial cells [#/area] in Urine sediment by Microscopy high power field,False,,0.2,False,False,False,No candidate is a clear match.
+50990,Theophylline,Blood,4049-3,Theophylline [Mass/volume] in Serum or Plasma,False,,0.2,False,False,False,No candidate is a clear match.
+51354,Metamyelocytes,Cerebrospinal Fluid (CSF),30366-9,Metamyelocytes/Leukocytes in Cerebrospinal Fluid,True,,0.2,False,False,False,No candidate is a clear match.
+51073,"Amylase/Creatinine Ratio, Urine",Urine,34235-2,Amylase/Creatinine [Ratio] in Urine,True,2160-0,0.96,True,False,False,"'Amylase/Creatinine Ratio, Urine' matches 'Creatinine [Mass/volume] in Serum or Plasma'."
+50901,Centromere,Blood,16570-4,Centromere Ab [Presence] in Serum by Immunofluorescence,False,,0.2,False,False,False,No candidate is a clear match.
+50916,DHEA-Sulfate,Blood,2191-5,Dehydroepiandrosterone sulfate (DHEA-S) [Mass/volume] in Serum or Plasma,False,,0.2,False,False,False,No candidate is a clear match.
+50976,"Protein, Total",Blood,2885-2,Protein [Mass/volume] in Serum or Plasma,False,,0.2,False,False,False,No candidate is a clear match.
+51336,Glyco A,Bone Marrow,33208-0,CD235a cells/cells in Bone marrow,False,,0.2,False,False,False,No candidate is a clear match.
+50941,Hepatitis B Surface Antigen,Blood,5196-1,Hepatitis B virus surface Ag [Presence] in Serum or Plasma by Immunoassay,True,,0.2,False,False,False,No candidate is a clear match.
+50969,"Phenytoin, Percent Free",Blood,10548-6,Phenytoin Free/Phenytoin.total in Serum or Plasma,False,,0.2,False,False,False,No candidate is a clear match.
+51151,Burr Cells,Blood,7790-9,Burr cells [Presence] in Blood by Light microscopy,False,,0.2,False,False,False,No candidate is a clear match.
+51094,pH,Urine,2756-5,pH of Urine,True,,0.2,False,False,False,No candidate is a clear match.
+51412,CD5,Other Body Fluid,57423-6,CD5 cells/cells in Body fluid,True,,0.2,False,False,False,No candidate is a clear match.
+50830,"pCO2, Body Fluid",Other Body Fluid,2023-0,Carbon dioxide [Partial pressure] in Body fluid,False,,0.2,False,False,False,No candidate is a clear match.
+51319,CD3,Bone Marrow,32529-0,CD3 cells/cells in Bone marrow,True,,0.2,False,False,False,No candidate is a clear match.
+51158,CD14,Blood,8111-7,CD14 cells/cells in Blood,True,,0.2,False,False,False,No candidate is a clear match.
+51493,RBC,Urine,5808-1,Erythrocytes [#/volume] in Urine sediment by Microscopy high power field,False,,0.2,False,False,False,No candidate is a clear match.
+50927,Gamma Glutamyltransferase,Blood,2324-2,Gamma glutamyl transferase [Enzymatic activity/volume] in Serum or Plasma,True,,0.2,False,False,False,No candidate is a clear match.
+51395,CD15,Other Body Fluid,51252-5,CD15 cells/cells in Body fluid,True,,0.2,False,False,False,No candidate is a clear match.
+50922,Ethanol,Blood,5642-4,Ethanol [Presence] in Serum or Plasma,False,,0.2,False,False,False,No candidate is a clear match.
+51140,Antithrombin,Blood,27811-9,Antithrombin actual/normal in Platelet poor plasma by Chromogenic method,False,,0.2,False,False,False,No candidate is a clear match.
+50930,Globulin,Blood,2336-6,Globulin [Mass/volume] in Serum,False,,0.2,False,False,False,No candidate is a clear match.
+50994,Thyroxine (T4),Blood,3026-2,Thyroxine (T4) [Mass/volume] in Serum or Plasma,True,,0.2,False,False,False,No candidate is a clear match.
+50870,"Anti-Gliadin Antibody, IgA",Blood,7893-1,Gliadin Ab [Units/volume] in Serum,True,,0.2,False,False,False,No candidate is a clear match.
+51265,Platelet Count,Blood,777-3,Platelets [#/volume] in Blood by Automated count,False,,0.2,False,False,False,No candidate is a clear match.
+50949,Immunoglobulin A,Blood,2458-8,IgA [Mass/volume] in Serum or Plasma,False,,0.2,False,False,False,No candidate is a clear match.
+50920,Estimated GFR (MDRD equation),Blood,33914-3,Glomerular filtration rate/1.73 sq M.predicted [Volume Rate/Area] in Serum or Plasma by Creatinine-based formula (MDRD),True,33914-3,0.96,True,False,True,'Estimated GFR (MDRD equation)' matches 'Glomerular filtration rate/1.73 sq M.predicted [Volume Rate/Area] in Serum or Plasma by Creatinine-based formula (MDRD)'.
+50831,pH,Other Body Fluid,2748-2,pH of Body fluid,True,,0.2,False,False,False,No candidate is a clear match.
+51282,"Reticulocyte Count, Absolute",Blood,14196-0,Reticulocytes [#/volume] in Blood,True,,0.2,False,False,False,No candidate is a clear match.
+51339,Iron Stain,Bone Marrow,13513-7,Iron.microscopic observation [Identifier] in Bone marrow by Potassium ferrocyanide stain,False,,0.2,False,False,False,No candidate is a clear match.
+51025,"Albumin, Body Fluid",Other Body Fluid,1747-5,Albumin [Mass/volume] in Body fluid,True,,0.2,False,False,False,No candidate is a clear match.
+51334,CD8,Bone Marrow,51372-1,CD8+HLA-DR+ cells/cells in Bone marrow,False,,0.2,False,False,False,No candidate is a clear match.
+51083,"Ethanol, Urine",Urine,5644-0,Ethanol [Presence] in Urine,True,,0.2,False,False,False,No candidate is a clear match.
+51331,CD64,Bone Marrow,51365-5,CD64 cells/cells in Bone marrow,True,,0.2,False,False,False,No candidate is a clear match.
+51002,Troponin I,Blood,10839-9,Troponin I.cardiac [Mass/volume] in Serum or Plasma,False,,0.2,False,False,False,No candidate is a clear match.
+50997,Tobramycin,Blood,35670-9,Tobramycin [Mass/volume] in Serum or Plasma,False,,0.2,False,False,False,No candidate is a clear match.
+50847,"Potassium, Ascites",Ascites,49789-1,Potassium [Moles/volume] in Peritoneal fluid,True,2823-3,0.96,True,False,False,"'Potassium, Ascites' matches 'Potassium [Moles/volume] in Serum or Plasma'."
+51484,Ketone,Urine,5797-6,Ketones [Mass/volume] in Urine by Test strip,False,,0.2,False,False,False,No candidate is a clear match.
+51145,Basophilic Stippling,Blood,703-9,Basophilic stippling [Presence] in Blood by Light microscopy,True,,0.2,False,False,False,No candidate is a clear match.
+51104,"Urea Nitrogen, Urine",Urine,3095-7,Urea nitrogen [Mass/volume] in Urine,True,3094-0,0.96,True,False,False,"'Urea Nitrogen, Urine' matches 'Urea nitrogen [Mass/volume] in Serum or Plasma'."
+50866,Ammonia,Blood,16362-6,Ammonia [Moles/volume] in Plasma,False,,0.2,False,False,False,No candidate is a clear match.
+51200,Eosinophils,Blood,711-2,Eosinophils [#/volume] in Blood by Automated count,True,,0.2,False,False,False,No candidate is a clear match.
+50929,Gentamicin,Blood,35668-3,Gentamicin [Mass/volume] in Serum or Plasma,False,,0.2,False,False,False,No candidate is a clear match.
+51473,Cysteine Crystals,Urine,5782-8,Crystals [type] in Urine sediment by Light microscopy,False,,0.2,False,False,False,No candidate is a clear match.
+51005,Uptake Ratio,Blood,3050-2,Triiodothyronine resin uptake (T3RU) in Serum or Plasma,False,,0.2,False,False,False,No candidate is a clear match.
+50821,pO2,Blood,11556-8,Oxygen [Partial pressure] in Blood,False,,0.2,False,False,False,No candidate is a clear match.
+50896,Calculated Thyroxine (T4) Index,Blood,32215-6,Thyroxine (T4) free index in Serum or Plasma by calculation,True,,0.2,False,False,False,No candidate is a clear match.
+51048,"Bicarbonate, Pleural",Pleural,54361-1,Bicarbonate [Moles/volume] in Pleural fluid,True,,0.2,False,False,False,No candidate is a clear match.
+51192,CD7,Blood,8135-6,CD7 cells/cells in Blood,True,,0.2,False,False,False,No candidate is a clear match.
+51105,"Uric Acid, Urine",Urine,3086-6,Urate [Mass/volume] in Urine,False,,0.2,False,False,False,No candidate is a clear match.
+51266,Platelet Smear,Blood,778-1,Platelets [#/volume] in Blood by Manual count,True,,0.2,False,False,False,No candidate is a clear match.
+51430,Metamyelocytes,Other Body Fluid,17801-2,Metamyelocytes/Leukocytes in Body fluid,True,,0.2,False,False,False,No candidate is a clear match.
+51309,CD14,Bone Marrow,32507-6,CD14 cells/cells in Bone marrow,True,,0.2,False,False,False,No candidate is a clear match.
+51298,Von Willebrand Factor Activity,Blood,6014-5,von Willebrand factor (vWf) actual/normal in Platelet poor plasma by Aggregometry.ristocetin cofactor activity,False,,0.2,False,False,False,No candidate is a clear match.
+51052,"Creatinine, Pleural",Pleural,14399-0,Creatinine [Mass/volume] in Pleural fluid,True,2160-0,0.96,True,False,False,"'Creatinine, Pleural' matches 'Creatinine [Mass/volume] in Serum or Plasma'."
+51099,Protein/Creatinine Ratio,Urine,2890-2,Protein/Creatinine [Mass Ratio] in Urine,True,2160-0,0.96,True,False,False,'Protein/Creatinine Ratio' matches 'Creatinine [Mass/volume] in Serum or Plasma'.
+51410,CD41,Other Body Fluid,51320-0,CD41 cells/cells in Body fluid,True,,0.2,False,False,False,No candidate is a clear match.
+51310,CD15,Bone Marrow,51251-7,CD15 cells/cells in Bone marrow,True,,0.2,False,False,False,No candidate is a clear match.
+51064,"Potassium, Stool",Stool,15202-5,Potassium [Moles/volume] in Stool,True,2823-3,0.96,True,False,False,"'Potassium, Stool' matches 'Potassium [Moles/volume] in Serum or Plasma'."
+51045,"Urea Nitrogen, Body Fluid",Other Body Fluid,3093-2,Urea nitrogen [Mass/volume] in Body fluid,True,3094-0,0.96,True,False,False,"'Urea Nitrogen, Body Fluid' matches 'Urea nitrogen [Mass/volume] in Serum or Plasma'."
+51207,Factor VIII Inhibitor,Blood,3204-5,Coagulation factor VIII inhibitor [Units/volume] in Platelet poor plasma by Coagulation assay,False,,0.2,False,False,False,No candidate is a clear match.
+51431,Monos,Other Body Fluid,10330-9,Monocytes/Leukocytes in Body fluid by Manual count,False,,0.2,False,False,False,No candidate is a clear match.
+51095,"Phosphate, Urine",Urine,2778-9,Phosphate [Mass/volume] in Urine,True,,0.2,False,False,False,No candidate is a clear match.
+51109,"Urine Volume, Total",Urine,28009-9,Volume of Urine,True,,0.2,False,False,False,No candidate is a clear match.
+51511,Urine Fat Bodies,Urine,2272-3,Fat [Presence] in Urine,True,,0.2,False,False,False,No candidate is a clear match.
+51360,Polys,Cerebrospinal Fluid (CSF),26517-3,Deprecated Polymorphonuclear cells/100 leukocytes in Cerebral spinal fluid,False,,0.2,False,False,False,No candidate is a clear match.
+51271,"Protein C, Functional",Blood,27818-4,Protein C actual/normal in Platelet poor plasma by Chromogenic method,False,,0.2,False,False,False,No candidate is a clear match.
+50957,Lithium,Blood,3719-2,Lithium [Mass/volume] in Serum or Plasma,False,,0.2,False,False,False,No candidate is a clear match.
+51171,CD22,Blood,14017-8,CD22 cells/cells in Blood,True,,0.2,False,False,False,No candidate is a clear match.
+51213,Fibrin Degradation Products,Blood,30226-5,Fibrin+Fibrinogen fragments [Mass/volume] in Platelet poor plasma,False,,0.2,False,False,False,No candidate is a clear match.
+50989,"Testosterone, Free",Blood,2991-8,Testosterone Free [Mass/volume] in Serum or Plasma,True,,0.2,False,False,False,No candidate is a clear match.
+51075,"Benzodiazepine Screen, Urine",Urine,3390-2,Benzodiazepines [Presence] in Urine,True,,0.2,False,False,False,No candidate is a clear match.
+50937,Hepatitis A Virus Antibody,Blood,5183-9,Hepatitis A virus Ab [Units/volume] in Serum or Plasma by Immunoassay,True,,0.2,False,False,False,No candidate is a clear match.
+50819,PEEP,Blood,20077-4,Positive end expiratory pressure setting Ventilator,False,,0.2,False,False,False,No candidate is a clear match.
+51349,Hypersegmented Neutrophils,Cerebrospinal Fluid (CSF),26506-6,Segmented neutrophils/Leukocytes in Cerebrospinal Fluid,True,,0.2,False,False,False,No candidate is a clear match.
+51214,"Fibrinogen, Functional",Blood,3255-7,Fibrinogen [Mass/volume] in Platelet poor plasma by Coagulation assay,False,,0.2,False,False,False,No candidate is a clear match.
+51254,Monocytes,Blood,742-7,Monocytes [#/volume] in Blood by Automated count,False,,0.2,False,False,False,No candidate is a clear match.
+50939,"Hepatitis B Core Antibody, IgM",Blood,31204-1,Hepatitis B virus core IgM Ab [Presence] in Serum,True,,0.2,False,False,False,No candidate is a clear match.
+51261,Pappenheimer Bodies,Blood,7795-8,Pappenheimer bodies [Presence] in Blood by Light microscopy,True,,0.2,False,False,False,No candidate is a clear match.
+50832,"pO2, Body Fluid",Other Body Fluid,2706-0,Oxygen [Partial pressure] in Body fluid,False,,0.2,False,False,False,No candidate is a clear match.
+51405,CD33,Other Body Fluid,51294-7,CD33 cells/cells in Body fluid,True,,0.2,False,False,False,No candidate is a clear match.
+51227,Hemogloblin S,Blood,4622-7,Hemoglobin S [Presence] in Blood by Electrophoresis acid (pH 6.3),False,,0.2,False,False,False,No candidate is a clear match.
+51458,"WBC, Pleural",Pleural,26467-1,Leukocytes [#/volume] in Pleural fluid,False,6690-2,0.96,True,False,False,"'WBC, Pleural' matches 'Leukocytes [#/volume] in Blood by Automated count'."
+50857,Acetone,Blood,5567-3,Acetone [Presence] in Serum or Plasma,False,,0.2,False,False,False,No candidate is a clear match.
+51497,Renal Epithelial Cells,Urine,26052-1,Epithelial cells.renal [#/area] in Urine sediment by Microscopy high power field,False,,0.2,False,False,False,No candidate is a clear match.
+51446,Lymphocytes,Pleural,26481-2,Lymphocytes/Leukocytes in Pleural fluid,True,,0.2,False,False,False,No candidate is a clear match.
+51197,Elliptocytes,Blood,6681-1,Microscopic observation [Identifier] in Tissue by Wright stain,False,,0.2,False,False,False,No candidate is a clear match.
+51305,CD117,Bone Marrow,42866-4,CD117 cells/cells in Bone marrow,True,,0.2,False,False,False,No candidate is a clear match.
+51087,Length of Urine Collection,Urine,13362-9,Specimen collection [Time] of Urine,True,,0.2,False,False,False,No candidate is a clear match.
+51299,Von Willebrand Factor Antigen,Blood,6012-9,von Willebrand factor (vWf) Ag [Units/volume] in Platelet poor plasma by Immunoassay,True,,0.2,False,False,False,No candidate is a clear match.
+51203,Factor IX,Blood,3188-0,Coagulation factor IX activity [Units/volume] in Platelet poor plasma by Chromogenic method,False,,0.2,False,False,False,No candidate is a clear match.
+51102,"Total Protein, Urine",Urine,2887-8,Protein [Presence] in Urine,True,,0.2,False,False,False,No candidate is a clear match.
+51245,"Lymphocytes, Percent",Blood,26478-8,Lymphocytes/Leukocytes in Blood,True,,0.2,False,False,False,No candidate is a clear match.
+51312,CD16/56,Bone Marrow,51255-8,CD16+CD56+ cells/cells in Bone marrow,True,,0.2,False,False,False,No candidate is a clear match.
+51280,Reptilase Time,Blood,6683-7,Batroxobin time in Platelet poor plasma by Coagulation assay,False,,0.2,False,False,False,No candidate is a clear match.
+51303,CD10,Bone Marrow,51216-0,CD10 cells/cells in Bone marrow,True,,0.2,False,False,False,No candidate is a clear match.
+50818,pCO2,Blood,11557-6,Carbon dioxide [Partial pressure] in Blood,False,,0.2,False,False,False,No candidate is a clear match.
+51404,CD3,Other Body Fluid,17826-9,CD3 cells/cells in Body fluid,True,,0.2,False,False,False,No candidate is a clear match.
+51391,CD11c,Other Body Fluid,51232-7,CD11c cells/cells in Body fluid,True,,0.2,False,False,False,No candidate is a clear match.
+51230,HLA-DR,Blood,32621-5,HLA-DR [Presence],True,,0.2,False,False,False,No candidate is a clear match.
+51415,CD64,Other Body Fluid,51366-3,CD64 cells/cells in Body fluid,True,,0.2,False,False,False,No candidate is a clear match.
+50945,Homocysteine,Blood,13965-9,Homocysteine [Moles/volume] in Serum or Plasma,False,,0.2,False,False,False,No candidate is a clear match.
+51267,Poikilocytosis,Blood,779-9,Poikilocytosis [Presence] in Blood by Light microscopy,True,,0.2,False,False,False,No candidate is a clear match.
+51457,"RBC, Pleural",Pleural,26456-4,Erythrocytes [#/volume] in Pleural fluid,False,,0.2,False,False,False,No candidate is a clear match.
+51097,"Potassium, Urine",Urine,2828-2,Potassium [Moles/volume] in Urine,True,2823-3,0.96,True,False,False,"'Potassium, Urine' matches 'Potassium [Moles/volume] in Serum or Plasma'."
+51297,Thrombin,Blood,3243-3,Thrombin time,True,,0.2,False,False,False,No candidate is a clear match.
+51467,Broad Casts,Urine,18487-9,Broad casts [#/area] in Urine sediment by Microscopy low power field,False,,0.2,False,False,False,No candidate is a clear match.
+50802,Base Excess,Blood,11555-0,Base excess in Blood by calculation,True,,0.2,False,False,False,No candidate is a clear match.
+51444,Eosinophils,Pleural,30379-2,Eosinophils/Leukocytes in Pleural fluid,True,,0.2,False,False,False,No candidate is a clear match.
+51222,Hemoglobin,Blood,718-7,Hemoglobin [Mass/volume] in Blood,True,718-7,0.96,True,False,True,'Hemoglobin' matches 'Hemoglobin [Mass/volume] in Blood'.
+51161,CD16,Blood,8115-8,CD16 cells/cells in Blood,True,,0.2,False,False,False,No candidate is a clear match.
+51209,Factor XI,Blood,3226-8,Coagulation factor XI activity actual/normal in Platelet poor plasma by Coagulation assay,False,,0.2,False,False,False,No candidate is a clear match.
+51066,24 hr Calcium,Urine,6874-2,Calcium [Mass/time] in 24 hour Urine,True,,0.2,False,False,False,No candidate is a clear match.
+50805,Carboxyhemoglobin,Blood,20563-3,Carboxyhemoglobin/Hemoglobin.total in Blood,True,,0.2,False,False,False,No candidate is a clear match.
+50956,Lipase,Blood,3040-3,Lipase [Enzymatic activity/volume] in Serum or Plasma,False,,0.2,False,False,False,No candidate is a clear match.
+51330,CD59,Bone Marrow,51358-0,CD59 cells/cells in Bone marrow,True,,0.2,False,False,False,No candidate is a clear match.
+51510,"Urine Crystals, Other",Urine,5783-6,Unidentified crystals [Presence] in Urine sediment by Light microscopy,False,,0.2,False,False,False,No candidate is a clear match.
+51489,NonSquamous Epithelial Cell,Urine,41284-1,Epithelial cells.non-squamous [#/area] in Urine sediment by Microscopy high power field,False,,0.2,False,False,False,No candidate is a clear match.
+51386,Bands,Other Body Fluid,26510-8,Band form neutrophils/Leukocytes in Body fluid,False,,0.2,False,False,False,No candidate is a clear match.
+51116,Lymphocytes,Ascites,26482-0,Lymphocytes/Leukocytes in Peritoneal fluid,True,,0.2,False,False,False,No candidate is a clear match.
+51054,"Lactate Dehydrogenase, Pleural",Pleural,2530-4,Lactate dehydrogenase [Enzymatic activity/volume] in Pleural fluid,True,,0.2,False,False,False,No candidate is a clear match.
+51077,"Calcium, Urine",Urine,2004-0,Calcium [Moles/volume] in Urine,True,,0.2,False,False,False,No candidate is a clear match.
+51427,Lymphocytes,Other Body Fluid,11031-2,Lymphocytes/Leukocytes in Body fluid,True,,0.2,False,False,False,No candidate is a clear match.
+51520,ANTI-MC,BLOOD,32042-4,Thyroperoxidase Ab [Presence] in Serum or Plasma,False,,0.2,False,False,False,No candidate is a clear match.
+51137,Anisocytosis,Blood,702-1,Anisocytosis [Presence] in Blood by Light microscopy,True,,0.2,False,False,False,No candidate is a clear match.
+51440,Atypical Lymphocytes,Pleural,33370-8,Variant lymphocytes/Leukocytes in Pleural fluid,True,,0.2,False,False,False,No candidate is a clear match.
+51437,Promyelocytes,Other Body Fluid,17799-8,Promyelocytes/Leukocytes in Body fluid,True,,0.2,False,False,False,No candidate is a clear match.
+50999,Tricyclic Antidepressant Screen,Blood,4073-3,Tricyclic antidepressants [Presence] in Serum or Plasma,True,,0.2,False,False,False,No candidate is a clear match.
+50948,Immunofixation,Blood,49275-1,Immunofixation for Serum or Plasma Narrative,True,,0.2,False,False,False,No candidate is a clear match.
+51100,"Sodium, Urine",Urine,2955-3,Sodium [Moles/volume] in Urine,True,2951-2,0.96,True,False,False,"'Sodium, Urine' matches 'Sodium [Moles/volume] in Serum or Plasma'."
+50977,Quinidine,Blood,6694-4,quiNIDine [Mass/volume] in Serum or Plasma,False,,0.2,False,False,False,No candidate is a clear match.
+51125,Polys,Ascites,26520-7,Granulocytes/Leukocytes in Peritoneal fluid,False,,0.2,False,False,False,No candidate is a clear match.
+50953,"Iron Binding Capacity, Total",Blood,2500-7,Iron binding capacity [Mass/volume] in Serum or Plasma,True,,0.2,False,False,False,No candidate is a clear match.
+51300,WBC Count,Blood,26464-8,Leukocytes [#/volume] in Blood,False,6690-2,0.96,True,False,False,'WBC Count' matches 'Leukocytes [#/volume] in Blood by Automated count'.
+50928,Gastrin,Blood,2333-3,Gastrin [Mass/volume] in Serum or Plasma,False,,0.2,False,False,False,No candidate is a clear match.
+51193,CD71,Blood,8136-4,CD71 cells/cells in Blood,True,,0.2,False,False,False,No candidate is a clear match.
+51488,Non-squamous Epithelial Cells,Urine,41284-1,Epithelial cells.non-squamous [#/area] in Urine sediment by Microscopy high power field,True,,0.2,False,False,False,No candidate is a clear match.
+51505,Uric Acid Crystals,Urine,5817-2,Urate crystals [Presence] in Urine sediment by Light microscopy,False,,0.2,False,False,False,No candidate is a clear match.
+51120,Monocytes,Ascites,26488-7,Monocytes/Leukocytes in Peritoneal fluid,True,,0.2,False,False,False,No candidate is a clear match.
+51448,Mesothelial Cells,Pleural,30431-1,Mesothelial cells/Leukocytes in Pleural fluid,True,,0.2,False,False,False,No candidate is a clear match.
+50809,Glucose,Blood,2339-0,Glucose [Mass/volume] in Blood,True,2339-0,0.97,True,False,True,'Glucose' matches 'Glucose [Mass/volume] in Blood'.
+50813,Lactate,Blood,32693-4,Lactate [Moles/volume] in Blood,True,,0.2,False,False,False,No candidate is a clear match.
+50880,Benzodiazepine Screen,Blood,42662-7,Benzodiazepines [Presence] in Blood,True,,0.2,False,False,False,No candidate is a clear match.
+51438,"RBC, Other Fluid",Other Body Fluid,26455-6,Erythrocytes [#/volume] in Body fluid,True,,0.2,False,False,False,No candidate is a clear match.
+51014,"Glucose, CSF",Cerebrospinal Fluid (CSF),2342-4,Glucose [Mass/volume] in Cerebrospinal Fluid,True,,0.2,False,False,False,No candidate is a clear match.
+51257,Nucleated Red Cells,Blood,772-4,Nucleated erythrocytes [#/volume] in Blood by Manual count,False,,0.2,False,False,False,No candidate is a clear match.
+51325,CD45,Bone Marrow,51340-8,CD45 (Lymphs) cells/cells in Bone marrow,True,,0.2,False,False,False,No candidate is a clear match.
+51253,Monocyte Count,Blood,26484-6,Monocytes [#/volume] in Blood,True,,0.2,False,False,False,No candidate is a clear match.
+51273,"Protein S, Functional",Blood,31102-7,Protein S actual/normal in Platelet poor plasma by Chromogenic method,False,,0.2,False,False,False,No candidate is a clear match.
+51262,Pencil Cells,Blood,10377-0,Pencil cells [Presence] in Blood by Light microscopy,False,,0.2,False,False,False,No candidate is a clear match.
+50878,Asparate Aminotransferase (AST),Blood,1920-8,Aspartate aminotransferase [Enzymatic activity/volume] in Serum or Plasma,True,1920-8,0.96,True,False,True,'Asparate Aminotransferase (AST)' matches 'Aspartate aminotransferase [Enzymatic activity/volume] in Serum or Plasma'.
+50904,"Cholesterol, HDL",Blood,2085-9,Cholesterol in HDL [Mass/volume] in Serum or Plasma,True,2085-9,0.81,False,False,True,"'Cholesterol, HDL' matches 'Cholesterol in HDL [Mass/volume] in Serum or Plasma' but another candidate is equally close."
+50898,Cancer Antigen 27.29,Blood,17842-6,Cancer Ag 27-29 [Units/volume] in Serum or Plasma,True,,0.2,False,False,False,No candidate is a clear match.
+51167,CD2,Blood,8118-2,CD2 cells/cells in Blood,True,,0.2,False,False,False,No candidate is a clear match.
+51413,CD56,Other Body Fluid,57424-4,CD56 cells/cells in Body fluid,True,,0.2,False,False,False,No candidate is a clear match.
+51080,Creatinine Clearance,Urine,33558-8,Creatinine renal clearance in Urine and Serum or Plasma collected for unspecified duration,False,2160-0,0.96,True,False,False,'Creatinine Clearance' matches 'Creatinine [Mass/volume] in Serum or Plasma'.
+51041,"Potassium, Body Fluid",Other Body Fluid,2821-7,Potassium [Moles/volume] in Body fluid,True,2823-3,0.96,True,False,False,"'Potassium, Body Fluid' matches 'Potassium [Moles/volume] in Serum or Plasma'."
+50852,% Hemoglobin A1c,Blood,4548-4,Hemoglobin A1c/Hemoglobin.total in Blood,True,4548-4,0.81,False,False,True,'% Hemoglobin A1c' matches 'Hemoglobin A1c/Hemoglobin.total in Blood' but another candidate is equally close.
+51003,Troponin T,Blood,6598-7,Troponin T.cardiac [Mass/volume] in Serum or Plasma,False,,0.2,False,False,False,No candidate is a clear match.
+51065,"Sodium, Stool",Stool,15207-4,Sodium [Moles/volume] in Stool,True,2951-2,0.96,True,False,False,"'Sodium, Stool' matches 'Sodium [Moles/volume] in Serum or Plasma'."
+50908,CK-MB Index,Blood,20569-0,Creatine kinase.MB/Creatine kinase.total in Serum or Plasma,False,,0.2,False,False,False,No candidate is a clear match.
+51088,"Magnesium, Urine",Urine,2598-1,Magnesium [Moles/volume] in Urine,True,,0.2,False,False,False,No candidate is a clear match.
+51302,Young Cells,Blood,51633-6,Platelets reticulated/Platelets in Blood,False,,0.2,False,False,False,No candidate is a clear match.
+51036,"Lipase, Body Fluid",Other Body Fluid,15212-4,Lipase [Enzymatic activity/volume] in Body fluid,True,,0.2,False,False,False,No candidate is a clear match.
+51477,Free Fat,Urine,53359-6,Fat [#/area] in Urine by Computer assisted method,False,,0.2,False,False,False,No candidate is a clear match.
+51249,MCHC,Blood,786-4,MCHC [Entitic Mass/volume] in Red Blood Cells by Automated count,False,,0.2,False,False,False,No candidate is a clear match.
+51191,CD64,Blood,17183-5,CD64 cells/cells in Blood,True,,0.2,False,False,False,No candidate is a clear match.
+51244,Lymphocytes,Blood,731-0,Lymphocytes [#/volume] in Blood by Automated count,False,,0.2,False,False,False,No candidate is a clear match.
+51470,Calcium Phosphate Crystals,Urine,5775-2,Calcium phosphate crystals [Presence] in Urine sediment by Light microscopy,True,,0.2,False,False,False,No candidate is a clear match.
+51251,Metamyelocytes,Blood,28541-1,Metamyelocytes/Leukocytes in Blood,True,,0.2,False,False,False,No candidate is a clear match.
+50924,Ferritin,Blood,2276-4,Ferritin [Mass/volume] in Serum or Plasma,False,,0.2,False,False,False,No candidate is a clear match.
+51006,Urea Nitrogen,Blood,3094-0,Urea nitrogen [Mass/volume] in Serum or Plasma,True,3094-0,0.96,True,False,True,'Urea Nitrogen' matches 'Urea nitrogen [Mass/volume] in Serum or Plasma'.
+50918,Double Stranded DNA,Blood,5130-0,DNA double strand Ab [Units/volume] in Serum,True,,0.2,False,False,False,No candidate is a clear match.
+51084,"Glucose, Urine",Urine,2350-7,Glucose [Mass/volume] in Urine,True,,0.2,False,False,False,No candidate is a clear match.
+51205,Factor VII,Blood,3198-9,Coagulation factor VII activity actual/normal in Platelet poor plasma by Coagulation assay,False,,0.2,False,False,False,No candidate is a clear match.
+51247,MacroOvalocytes,Blood,10376-2,Oval macrocytes [Presence] in Blood by Light microscopy,False,,0.2,False,False,False,No candidate is a clear match.
+50935,Haptoglobin,Blood,4542-7,Haptoglobin [Mass/volume] in Serum or Plasma,False,,0.2,False,False,False,No candidate is a clear match.
+51376,Macrophage,Joint Fluid,33376-5,Macrophages/Leukocytes in Synovial fluid,True,,0.2,False,False,False,No candidate is a clear match.
+51258,Osmotic Fragility,Blood,34964-7,Osmotic fragility [Interpretation] of Red Blood Cells,True,,0.2,False,False,False,No candidate is a clear match.
+51012,"Bilirubin, Total, CSF",Cerebrospinal Fluid (CSF),1973-7,Bilirubin.total [Mass/volume] in Cerebrospinal Fluid,True,,0.2,False,False,False,No candidate is a clear match.
+51409,CD4/CD8 Ratio,Other Body Fluid,18266-7,CD3+CD4+ (T4 helper) cells/CD3+CD8+ (T8 suppressor cells) cells [# Ratio] in Body fluid,False,,0.2,False,False,False,No candidate is a clear match.
+51010,Vitamin B12,Blood,2170-9,Deprecated Cobalamin [Mass/volume] in Serum,False,,0.2,False,False,False,No candidate is a clear match.
+51179,CD38,Blood,8126-5,CD38 cells/cells in Blood,True,,0.2,False,False,False,No candidate is a clear match.
+51208,Factor X,Blood,3218-5,Coagulation factor X activity actual/normal in Platelet poor plasma by Coagulation assay,False,,0.2,False,False,False,No candidate is a clear match.
+50958,Luteinizing Hormone,Blood,1599-0,Lutropin [Mass/volume] in Serum or Plasma --baseline,False,,0.2,False,False,False,No candidate is a clear match.
+51085,"HCG, Urine, Qualitative",Urine,2106-3,Choriogonadotropin [Presence] in Urine,False,,0.2,False,False,False,No candidate is a clear match.
+50971,Potassium,Blood,2823-3,Potassium [Moles/volume] in Serum or Plasma,True,2823-3,0.96,True,False,True,'Potassium' matches 'Potassium [Moles/volume] in Serum or Plasma'.
+51211,Factor XIII,Blood,3240-9,Coagulation factor XIII coagulum dissolution [Units/volume] in Platelet poor plasma by Coagulation assay,False,,0.2,False,False,False,No candidate is a clear match.
+50817,Oxygen Saturation,Blood,20564-1,Oxygen saturation in Blood,True,,0.2,False,False,False,No candidate is a clear match.
+51402,CD23,Other Body Fluid,51269-9,CD23 cells/cells in Body fluid,True,,0.2,False,False,False,No candidate is a clear match.
+51392,CD13,Other Body Fluid,51238-4,CD13 cells/cells in Body fluid,True,,0.2,False,False,False,No candidate is a clear match.
+51220,Heinz Body Prep,Blood,48068-1,Heinz bodies [Presence] in Blood,True,,0.2,False,False,False,No candidate is a clear match.
+50921,Estradiol,Blood,2243-4,Estradiol (E2) [Mass/volume] in Serum or Plasma,False,,0.2,False,False,False,No candidate is a clear match.
+50940,Hepatitis B Surface Antibody,Blood,5193-8,Hepatitis B virus surface Ab [Units/volume] in Serum or Plasma by Immunoassay,True,,0.2,False,False,False,No candidate is a clear match.
+51291,Sickle Cells,Blood,801-1,Sickle cells [Presence] in Blood by Light microscopy,False,,0.2,False,False,False,No candidate is a clear match.
+50946,Human Chorionic Gonadotropin,Blood,2119-6,Choriogonadotropin [Moles/volume] in Serum or Plasma,True,,0.2,False,False,False,No candidate is a clear match.
+51479,Granular Casts,Urine,5793-5,Granular casts [#/area] in Urine sediment by Microscopy low power field,False,,0.2,False,False,False,No candidate is a clear match.
+51183,CD45,Blood,8130-7,CD45 (Lymphs) cells/cells in Blood,False,,0.2,False,False,False,No candidate is a clear match.
+51216,Fragmented Cells,Blood,10373-9,Fragments [Presence] in Blood by Light microscopy,False,,0.2,False,False,False,No candidate is a clear match.
+51199,Eosinophil Count,Blood,26449-9,Eosinophils [#/volume] in Blood,True,,0.2,False,False,False,No candidate is a clear match.
+51447,Macrophages,Pleural,40520-9,Macrophages/Leukocytes in Pleural fluid by Manual count,True,,0.2,False,False,False,No candidate is a clear match.
+51101,Total Collection Time,Urine,13362-9,Specimen collection [Time] of Urine,True,,0.2,False,False,False,No candidate is a clear match.
+51133,Absolute Lymphocyte Count,Blood,26474-7,Lymphocytes [#/volume] in Blood,True,,0.2,False,False,False,No candidate is a clear match.
+51127,"RBC, Ascites",Ascites,26457-2,Erythrocytes [#/volume] in Peritoneal fluid,False,,0.2,False,False,False,No candidate is a clear match.
+50938,Hepatitis A Virus IgM Antibody,Blood,22314-9,Hepatitis A virus IgM Ab [Presence] in Serum,True,,0.2,False,False,False,No candidate is a clear match.
+51018,"Total Protein, CSF",Cerebrospinal Fluid (CSF),2880-3,Protein [Mass/volume] in Cerebrospinal Fluid,True,,0.2,False,False,False,No candidate is a clear match.
+51375,Lymphocytes,Joint Fluid,26483-8,Lymphocytes/Leukocytes in Synovial fluid,True,,0.2,False,False,False,No candidate is a clear match.
+51024,"Total Protein, Joint Fluid",Joint Fluid,2886-0,Protein [Mass/volume] in Synovial fluid,True,,0.2,False,False,False,No candidate is a clear match.
+51114,Eosinophils,Ascites,30380-0,Eosinophils/Leukocytes in Peritoneal fluid,True,,0.2,False,False,False,No candidate is a clear match.
+50960,Magnesium,Blood,2601-3,Magnesium [Moles/volume] in Serum or Plasma,False,,0.2,False,False,False,No candidate is a clear match.
+50855,Absolute Hemoglobin,Blood,718-7,Hemoglobin [Mass/volume] in Blood,True,718-7,0.96,True,False,True,'Absolute Hemoglobin' matches 'Hemoglobin [Mass/volume] in Blood'.
+51204,Factor V,Blood,3193-0,Coagulation factor V activity actual/normal in Platelet poor plasma by Coagulation assay,False,,0.2,False,False,False,No candidate is a clear match.
+50981,Salicylate,Blood,4023-8,Salicylates [Presence] in Serum or Plasma,False,,0.2,False,False,False,No candidate is a clear match.
+51421,Glyco A,Other Body Fluid,57430-1,CD235a cells/cells in Body fluid,True,,0.2,False,False,False,No candidate is a clear match.
+51268,Polychromasia,Blood,10378-8,Polychromasia [Presence] in Blood by Light microscopy,True,,0.2,False,False,False,No candidate is a clear match.
+51134,Acanthocytes,Blood,7789-1,Acanthocytes [Presence] in Blood by Light microscopy,True,,0.2,False,False,False,No candidate is a clear match.
+51313,CD19,Bone Marrow,32525-8,CD19 cells/cells in Bone marrow,True,,0.2,False,False,False,No candidate is a clear match.
+50891,C4,Blood,4498-2,Complement C4 [Mass/volume] in Serum or Plasma,False,,0.2,False,False,False,No candidate is a clear match.
+51483,Hyphenated Yeast,Urine,41865-7,Yeast.hyphae [Presence] in Urine sediment by Light microscopy,False,,0.2,False,False,False,No candidate is a clear match.
+51124,Plasma,Ascites,40518-3,Plasma cells/Leukocytes in Peritoneal fluid by Manual count,False,,0.2,False,False,False,No candidate is a clear match.
+51482,Hyaline Casts,Urine,5796-8,Hyaline casts [#/area] in Urine sediment by Microscopy low power field,False,,0.2,False,False,False,No candidate is a clear match.
+51400,CD20,Other Body Fluid,57418-6,CD20 cells/cells in Body fluid,True,,0.2,False,False,False,No candidate is a clear match.
+51112,Basophils,Ascites,35069-4,Basophils/Leukocytes in Peritoneal fluid,True,,0.2,False,False,False,No candidate is a clear match.
+50899,Carbamazepine,Blood,3432-2,carBAMazepine [Mass/volume] in Serum or Plasma,True,,0.2,False,False,False,No candidate is a clear match.
+51229,"Heparin, LMW",Blood,32684-3,LMW Heparin [Units/volume] in Platelet poor plasma,False,,0.2,False,False,False,No candidate is a clear match.
+51468,Calcium Carbonate Crystals,Urine,5773-7,Calcium carbonate crystals [Presence] in Urine sediment by Light microscopy,True,,0.2,False,False,False,No candidate is a clear match.
+50963,NTproBNP,Blood,33762-6,Natriuretic peptide.B prohormone N-Terminal [Mass/volume] in Serum or Plasma,False,,0.2,False,False,False,No candidate is a clear match.
+51009,Vancomycin,Blood,20578-1,Vancomycin [Mass/volume] in Serum or Plasma,False,,0.2,False,False,False,No candidate is a clear match.
+51276,Quantitative G6PD,Blood,32546-4,Glucose-6-Phosphate dehydrogenase [Enzymatic activity/mass] in Red Blood Cells,False,,0.2,False,False,False,No candidate is a clear match.
+50889,C-Reactive Protein,Blood,1988-5,C reactive protein [Mass/volume] in Serum or Plasma,True,,0.2,False,False,False,No candidate is a clear match.
+50851,"Urea Nitrogen, Ascites",Ascites,12265-5,Urea nitrogen [Mass/volume] in Peritoneal fluid,True,3094-0,0.96,True,False,False,"'Urea Nitrogen, Ascites' matches 'Urea nitrogen [Mass/volume] in Serum or Plasma'."
+50992,Thyroid Peroxidase Antibodies,Blood,8099-4,Thyroperoxidase Ab [Units/volume] in Serum or Plasma,True,,0.2,False,False,False,No candidate is a clear match.
+51091,"Myoglobin, Urine",Urine,2640-1,Myoglobin [Presence] in Urine,True,,0.2,False,False,False,No candidate is a clear match.
+51089,Marijuana,Urine,3427-2,Cannabinoids [Presence] in Urine,False,,0.2,False,False,False,No candidate is a clear match.
+51082,"Creatinine, Urine",Urine,2161-8,Creatinine [Mass/volume] in Urine,True,2160-0,0.96,True,False,False,"'Creatinine, Urine' matches 'Creatinine [Mass/volume] in Serum or Plasma'."
+51464,Bilirubin,Urine,5770-3,Bilirubin.total [Presence] in Urine by Test strip,False,,0.2,False,False,False,No candidate is a clear match.
+51393,CD138,Other Body Fluid,42871-4,CD138 cells/cells in Body fluid,True,,0.2,False,False,False,No candidate is a clear match.
+50875,Anti-Parietal Cell Antibody,Blood,26969-6,Parietal cell Ab [Presence] in Serum by Immunofluorescence,True,,0.2,False,False,False,No candidate is a clear match.
+51422,"Hematocrit, Other Fluid",Other Body Fluid,11153-4,Hematocrit [Volume Fraction] of Body fluid by calculation,True,,0.2,False,False,False,No candidate is a clear match.
+51270,"Protein C, Antigen",Blood,27820-0,Protein C Ag actual/normal in Platelet poor plasma by Immunoassay,False,,0.2,False,False,False,No candidate is a clear match.
+51178,CD34,Blood,8125-7,CD34 cells/cells in Blood,True,,0.2,False,False,False,No candidate is a clear match.
+51401,CD22,Other Body Fluid,42875-5,CD22 cells/cells in Body fluid,True,,0.2,False,False,False,No candidate is a clear match.
+50954,Lactate Dehydrogenase (LD),Blood,2532-0,Lactate dehydrogenase [Enzymatic activity/volume] in Serum or Plasma,True,,0.2,False,False,False,No candidate is a clear match.
+51494,RBC Casts,Urine,5807-3,RBC casts [#/area] in Urine sediment by Microscopy low power field,False,,0.2,False,False,False,No candidate is a clear match.
+50892,CA-125,Blood,10334-1,Cancer Ag 125 [Units/volume] in Serum or Plasma,False,,0.2,False,False,False,No candidate is a clear match.
+51516,WBC,Urine,5821-4,Leukocytes [#/area] in Urine sediment by Microscopy high power field,False,6690-2,0.96,True,False,False,'WBC' matches 'Leukocytes [#/volume] in Blood by Automated count'.
+51269,Promyelocytes,Blood,781-5,Promyelocytes [#/volume] in Blood by Manual count,True,,0.2,False,False,False,No candidate is a clear match.
+51287,Schistocytes,Blood,800-3,Schistocytes [Presence] in Blood by Light microscopy,True,,0.2,False,False,False,No candidate is a clear match.
+50843,"Lactate Dehydrogenase, Ascites",Ascites,2531-2,Lactate dehydrogenase [Enzymatic activity/volume] in Peritoneal fluid,True,,0.2,False,False,False,No candidate is a clear match.
+50816,Oxygen,Blood,19994-3,Oxygen/Total gas setting [Volume Fraction] Ventilator,False,,0.2,False,False,False,No candidate is a clear match.
+51184,CD5,Blood,8132-3,CD5 cells/cells in Blood,True,,0.2,False,False,False,No candidate is a clear match.
+51023,"LD, Joint Fluid",Joint Fluid,2533-8,Lactate dehydrogenase [Enzymatic activity/volume] in Synovial fluid,False,,0.2,False,False,False,No candidate is a clear match.
+50862,Albumin,Blood,1751-7,Albumin [Mass/volume] in Serum or Plasma,False,,0.2,False,False,False,No candidate is a clear match.
+51130,Absolute CD3 Count,Blood,8124-0,CD3 cells/cells in Blood,True,,0.2,False,False,False,No candidate is a clear match.
+51507,"Urine Casts, Other",Urine,9842-6,Casts [#/area] in Urine sediment by Microscopy low power field,False,,0.2,False,False,False,No candidate is a clear match.
+51150,Blood Parasite Smear,Blood,24429-3,Parasite identified in Blood,True,,0.2,False,False,False,No candidate is a clear match.
+50801,Alveolar-arterial Gradient,Blood,19991-9,Alveolar-arterial oxygen Partial pressure difference,True,,0.2,False,False,False,No candidate is a clear match.
+50863,Alkaline Phosphatase,Blood,6768-6,Alkaline phosphatase [Enzymatic activity/volume] in Serum or Plasma,True,,0.2,False,False,False,No candidate is a clear match.
+50833,Potassium,Other Body Fluid,2821-7,Potassium [Moles/volume] in Body fluid,True,2823-3,0.96,True,False,False,'Potassium' matches 'Potassium [Moles/volume] in Serum or Plasma'.
+51462,Amorphous Crystals,Urine,8246-1,Amorphous sediment [Presence] in Urine sediment by Light microscopy,False,,0.2,False,False,False,No candidate is a clear match.
+51008,Valproic Acid,Blood,4086-5,Valproate [Mass/volume] in Serum or Plasma,False,,0.2,False,False,False,No candidate is a clear match.
+50868,Anion Gap,Blood,1863-0,Anion gap in Serum or Plasma by Calculated.4Ions,False,,0.2,False,False,False,No candidate is a clear match.
+51463,Bacteria,Urine,5769-5,Bacteria [#/area] in Urine sediment by Microscopy high power field,False,,0.2,False,False,False,No candidate is a clear match.
+51068,24 hr Protein,Urine,2889-4,Protein [Mass/time] in 24 hour Urine,True,,0.2,False,False,False,No candidate is a clear match.
+50926,Follicle Stimulating Hormone,Blood,15067-2,Follitropin [Units/volume] in Serum or Plasma,False,,0.2,False,False,False,No candidate is a clear match.
+50841,"Creatinine, Ascites",Ascites,12191-3,Creatinine [Mass/volume] in Peritoneal fluid,True,2160-0,0.96,True,False,False,"'Creatinine, Ascites' matches 'Creatinine [Mass/volume] in Serum or Plasma'."
+50914,Cyclosporin,Blood,3521-2,cycloSPORINE [Mass/volume] in Serum,False,,0.2,False,False,False,No candidate is a clear match.
+51418,CD8,Other Body Fluid,17824-4,CD3+CD8+ (T8 suppressor) cells/cells in Body fluid,False,,0.2,False,False,False,No candidate is a clear match.
+51367,Basophils,Joint Fluid,17833-5,Basophils/Leukocytes in Synovial fluid,True,,0.2,False,False,False,No candidate is a clear match.
+51198,Envelope Cells,Blood,681-7,Microscopic observation [Identifier] in Specimen by Wright stain,False,,0.2,False,False,False,No candidate is a clear match.
+51504,Tyrosine Crystals,Urine,5815-6,Tyrosine crystals [Presence] in Urine sediment by Light microscopy,True,,0.2,False,False,False,No candidate is a clear match.
+50864,Alpha-Fetoprotein,Blood,1834-1,Alpha-1-Fetoprotein [Mass/volume] in Serum or Plasma,True,,0.2,False,False,False,No candidate is a clear match.
+51040,"Phosphate, Body Fluid",Other Body Fluid,12242-4,Phosphate [Mass/volume] in Body fluid,True,,0.2,False,False,False,No candidate is a clear match.
+51043,"Total Protein, Body Fluid",Other Body Fluid,2881-1,Protein [Mass/volume] in Body fluid,True,,0.2,False,False,False,No candidate is a clear match.
+51383,"RBC, Joint Fluid",Joint Fluid,26458-0,Erythrocytes [#/volume] in Synovial fluid,False,,0.2,False,False,False,No candidate is a clear match.
+51382,Polys,Joint Fluid,26522-3,Granulocytes/Leukocytes in Synovial fluid,False,,0.2,False,False,False,No candidate is a clear match.
+51146,Basophils,Blood,704-7,Basophils [#/volume] in Blood by Automated count,True,,0.2,False,False,False,No candidate is a clear match.
+51294,Target Cells,Blood,10381-2,Target cells [Presence] in Blood by Light microscopy,False,,0.2,False,False,False,No candidate is a clear match.
+51411,CD45,Other Body Fluid,17823-6,CD45 (Lymphs) cells/cells in Body fluid,True,,0.2,False,False,False,No candidate is a clear match.
+51283,"Reticulocyte Count, Automated",Blood,17849-1,Reticulocytes/Erythrocytes in Blood by Automated count,True,,0.2,False,False,False,No candidate is a clear match.
+51076,"Bicarbonate, Urine",Urine,1964-6,Bicarbonate [Moles/volume] in Urine,True,,0.2,False,False,False,No candidate is a clear match.
+50834,"Sodium, Body Fluid",Other Body Fluid,2950-4,Sodium [Moles/volume] in Body fluid,True,2951-2,0.96,True,False,False,"'Sodium, Body Fluid' matches 'Sodium [Moles/volume] in Serum or Plasma'."
+51385,Atypical Lymphocytes,Other Body Fluid,30417-0,Variant lymphocytes/Leukocytes in Body fluid,True,,0.2,False,False,False,No candidate is a clear match.
+51221,Hematocrit,Blood,4544-3,Hematocrit [Volume Fraction] of Blood by Automated count,False,,0.2,False,False,False,No candidate is a clear match.
+51210,Factor XII,Blood,3232-6,Coagulation factor XII activity actual/normal in Platelet poor plasma by Coagulation assay,False,,0.2,False,False,False,No candidate is a clear match.
+51188,CD56,Blood,8133-1,CD56 cells/cells in Blood,True,,0.2,False,False,False,No candidate is a clear match.
+51110,Atypical Lymphocytes,Ascites,33369-0,Variant lymphocytes/Leukocytes in Peritoneal fluid,True,,0.2,False,False,False,No candidate is a clear match.
+51228,Heparin,Blood,13055-9,Heparin [Units/volume] in Platelet poor plasma,False,,0.2,False,False,False,No candidate is a clear match.
+51478,Glucose,Urine,5792-7,Glucose [Mass/volume] in Urine by Test strip,False,,0.2,False,False,False,No candidate is a clear match.
+50996,"Tissue Transglutaminase Ab, IgA",Blood,31017-7,Tissue transglutaminase IgA Ab [Units/volume] in Serum,True,,0.2,False,False,False,No candidate is a clear match.
+51149,Bleeding Time,Blood,11067-6,Bleeding time,True,,0.2,False,False,False,No candidate is a clear match.
+51399,CD2,Other Body Fluid,17827-7,CD2 cells/cells in Body fluid,True,,0.2,False,False,False,No candidate is a clear match.
+51026,"Amylase, Body Fluid",Other Body Fluid,1795-4,Amylase [Enzymatic activity/volume] in Body fluid,True,,0.2,False,False,False,No candidate is a clear match.
+51128,"WBC, Ascites",Ascites,26468-9,Leukocytes [#/volume] in Peritoneal fluid,False,6690-2,0.96,True,False,False,"'WBC, Ascites' matches 'Leukocytes [#/volume] in Blood by Automated count'."
+51053,"Glucose, Pleural",Pleural,2346-5,Glucose [Mass/volume] in Pleural fluid,True,,0.2,False,False,False,No candidate is a clear match.
+51455,Polys,Pleural,26519-9,Granulocytes/Leukocytes in Pleural fluid,True,,0.2,False,False,False,No candidate is a clear match.
+50803,"Calculated Bicarbonate, Whole Blood",Blood,1959-6,Bicarbonate [Moles/volume] in Blood,True,,0.2,False,False,False,No candidate is a clear match.
+50972,Procainamide,Blood,3982-6,Procainamide [Mass/volume] in Serum or Plasma,True,,0.2,False,False,False,No candidate is a clear match.
+50962,N-Acetylprocainamide (NAPA),Blood,3834-9,N-acetylprocainamide [Mass/volume] in Serum or Plasma,True,,0.2,False,False,False,No candidate is a clear match.
+50910,Creatine Kinase (CK),Blood,2157-6,Creatine kinase [Enzymatic activity/volume] in Serum or Plasma,False,,0.2,False,False,False,No candidate is a clear match.
+51164,CD19,Blood,8117-4,CD19 cells/cells in Blood,True,,0.2,False,False,False,No candidate is a clear match.
+51314,CD2,Bone Marrow,32527-4,CD2 cells/cells in Bone marrow,True,,0.2,False,False,False,No candidate is a clear match.
+51092,"Opiate Screen, Urine",Urine,3879-4,Opiates [Presence] in Urine,True,,0.2,False,False,False,No candidate is a clear match.
+50808,Free Calcium,Blood,1994-3,Calcium.ionized [Moles/volume] in Blood,False,,0.2,False,False,False,No candidate is a clear match.
+50943,Hepatitis C Virus Antibody,Blood,16128-1,Hepatitis C virus Ab [Presence] in Serum,True,,0.2,False,False,False,No candidate is a clear match.
+51212,Fetal Hemoglobin,Blood,4576-5,Hemoglobin F/Hemoglobin.total in Blood,True,718-7,0.96,True,False,False,'Fetal Hemoglobin' matches 'Hemoglobin [Mass/volume] in Blood'.
+51348,"Hematocrit, CSF",Cerebrospinal Fluid (CSF),30398-2,Hematocrit [Volume Fraction] of Cerebrospinal Fluid by calculation,True,,0.2,False,False,False,No candidate is a clear match.
+51347,Eosinophils,Cerebrospinal Fluid (CSF),26451-5,Eosinophils/Leukocytes in Cerebrospinal Fluid,True,,0.2,False,False,False,No candidate is a clear match.
+50907,"Cholesterol, Total",Blood,2093-3,Cholesterol [Mass/volume] in Serum or Plasma,True,2093-3,0.96,True,False,True,"'Cholesterol, Total' matches 'Cholesterol [Mass/volume] in Serum or Plasma'."
+50850,"Triglycerides, Ascites",Ascites,14447-7,Triglyceride [Mass/volume] in Peritoneal fluid,True,2571-8,0.96,True,False,False,"'Triglycerides, Ascites' matches 'Triglyceride [Mass/volume] in Serum or Plasma'."
+50893,"Calcium, Total",Blood,2000-8,Calcium [Moles/volume] in Serum or Plasma,False,,0.2,False,False,False,No candidate is a clear match.
+50942,Hepatitis B Virus Core Antibody,Blood,5187-0,Deprecated Hepatitis B virus core Ab [Units/volume] in Serum by Immunoassay,True,,0.2,False,False,False,No candidate is a clear match.
+51031,"Cholesterol, Body Fluid",Other Body Fluid,12183-0,Cholesterol [Mass/volume] in Body fluid,True,2093-3,0.96,True,False,False,"'Cholesterol, Body Fluid' matches 'Cholesterol [Mass/volume] in Serum or Plasma'."
+51224,Hemoglobin C,Blood,4561-7,Hemoglobin C/Hemoglobin.total in Blood by Electrophoresis acid (pH 6.3),False,718-7,0.96,True,False,False,'Hemoglobin C' matches 'Hemoglobin [Mass/volume] in Blood'.
+51020,"Amylase, Joint Fluid",Joint Fluid,14388-3,Amylase [Enzymatic activity/volume] in Synovial fluid,False,,0.2,False,False,False,No candidate is a clear match.
+51051,"Cholesterol, Pleural",Pleural,9618-0,Cholesterol [Mass/volume] in Pleural fluid,True,2093-3,0.96,True,False,False,"'Cholesterol, Pleural' matches 'Cholesterol [Mass/volume] in Serum or Plasma'."
+51241,Leukocyte Alkaline Phosphatase,Blood,4659-9,Leukocyte phosphatase [Enzymatic activity/volume] in Leukocytes,False,,0.2,False,False,False,No candidate is a clear match.
+51365,Atypical Lymphocytes,Joint Fluid,33371-6,Variant lymphocytes/Leukocytes in Synovial fluid,True,,0.2,False,False,False,No candidate is a clear match.
+51366,Bands,Joint Fluid,33361-7,Band form neutrophils/Leukocytes in Synovial fluid,False,,0.2,False,False,False,No candidate is a clear match.
+51342,Wright Giemsa,Bone Marrow,10355-6,Microscopic observation [Identifier] in Bone marrow by Wright Giemsa stain,True,,0.2,False,False,False,No candidate is a clear match.
+51063,"Osmolality, Stool",Stool,2693-0,Osmolality of Stool,True,,0.2,False,False,False,No candidate is a clear match.
+51306,CD11c,Bone Marrow,33202-3,CD11c cells/cells in Bone marrow,True,,0.2,False,False,False,No candidate is a clear match.
+50883,"Bilirubin, Direct",Blood,1968-7,Bilirubin.direct [Mass/volume] in Serum or Plasma,True,,0.2,False,False,False,No candidate is a clear match.
+51353,Mesothelial cells,Cerebrospinal Fluid (CSF),30429-5,Mesothelial cells/Leukocytes in Cerebrospinal Fluid,True,,0.2,False,False,False,No candidate is a clear match.
+50970,Phosphate,Blood,2777-1,Phosphate [Mass/volume] in Serum or Plasma,False,,0.2,False,False,False,No candidate is a clear match.
+51139,Anticardiolipin Antibody IgM,Blood,3182-3,Cardiolipin IgM Ab [Units/volume] in Serum by Immunoassay,False,,0.2,False,False,False,No candidate is a clear match.
+51044,Triglycer,Other Body Fluid,12228-3,Triglyceride [Mass/volume] in Body fluid,True,,0.2,False,False,False,No candidate is a clear match.
+51072,"Amylase, Urine",Urine,1799-6,Amylase [Enzymatic activity/volume] in Urine,False,,0.2,False,False,False,No candidate is a clear match.
+50902,Chloride,Blood,2075-0,Chloride [Moles/volume] in Serum or Plasma,False,,0.2,False,False,False,No candidate is a clear match.
+50849,"Total Protein, Ascites",Ascites,2883-7,Protein [Mass/volume] in Peritoneal fluid,False,,0.2,False,False,False,No candidate is a clear match.
+51466,Blood,Urine,5794-3,Hemoglobin [Presence] in Urine by Test strip,False,,0.2,False,False,False,No candidate is a clear match.
+51346,Blasts,Cerebrospinal Fluid (CSF),26447-3,Blasts/Leukocytes in Cerebrospinal Fluid,True,,0.2,False,False,False,No candidate is a clear match.
+51380,NRBC,Joint Fluid,48040-0,Nucleated erythrocytes/Leukocytes [Ratio] in Synovial fluid by Manual count,False,,0.2,False,False,False,No candidate is a clear match.
+51039,"Osmolality, Body Fluid",Other Body Fluid,15200-9,Osmolality of Body fluid,True,,0.2,False,False,False,No candidate is a clear match.
+51042,"Sodium, Body Fluid",Other Body Fluid,2950-4,Sodium [Moles/volume] in Body fluid,True,2951-2,0.96,True,False,False,"'Sodium, Body Fluid' matches 'Sodium [Moles/volume] in Serum or Plasma'."
+51499,Sperm,Urine,8248-7,Spermatozoa [Presence] in Urine sediment by Light microscopy,False,,0.2,False,False,False,No candidate is a clear match.
+51260,Ovalocytes,Blood,774-0,Ovalocytes [Presence] in Blood by Light microscopy,False,,0.2,False,False,False,No candidate is a clear match.
+50879,Barbiturate Screen,Blood,3376-1,"Barbiturates [Presence] in Serum, Plasma or Blood",True,,0.2,False,False,False,No candidate is a clear match.
+51486,Leukocytes,Urine,5799-2,Leukocyte esterase [Presence] in Urine by Test strip,False,,0.2,False,False,False,No candidate is a clear match.
+51275,PTT,Blood,3173-2,aPTT in Blood by Coagulation assay,False,,0.2,False,False,False,No candidate is a clear match.
+50931,Glucose,Blood,2345-7,Glucose [Mass/volume] in Serum or Plasma,True,2339-0,0.97,True,False,False,'Glucose' matches 'Glucose [Mass/volume] in Blood'.
+50837,"Bicarbonate, Ascites",Ascites,54360-3,Bicarbonate [Moles/volume] in Peritoneal fluid,True,,0.2,False,False,False,No candidate is a clear match.
+51096,Porphobilinogen Screen,Urine,2809-2,Porphobilinogen [Presence] in Urine,True,,0.2,False,False,False,No candidate is a clear match.
+51513,Urine Specimen Type,Urine,19159-3,Urinalysis specimen collection method,True,,0.2,False,False,False,No candidate is a clear match.
+51182,CD41,Blood,17148-8,CD41 cells/cells in Blood,True,,0.2,False,False,False,No candidate is a clear match.
+50903,Cholesterol Ratio (Total/HDL),Blood,9322-9,Cholesterol.total/Cholesterol in HDL [Percentile],True,2085-9,0.81,False,False,False,'Cholesterol Ratio (Total/HDL)' matches 'Cholesterol in HDL [Mass/volume] in Serum or Plasma' but another candidate is equally close.
+51017,"PEP, CSF",Cerebrospinal Fluid (CSF),24352-7,Protein electrophoresis panel - Cerebrospinal Fluid,True,,0.2,False,False,False,No candidate is a clear match.
+51079,"Cocaine, Urine",Urine,3397-7,Cocaine [Presence] in Urine,True,,0.2,False,False,False,No candidate is a clear match.
+51394,CD14,Other Body Fluid,51248-3,CD14 cells/cells in Body fluid,True,,0.2,False,False,False,No candidate is a clear match.
+50814,Methemoglobin,Blood,2614-6,Methemoglobin/Hemoglobin.total in Blood,True,,0.2,False,False,False,No candidate is a clear match.
+51011,<Albumin>,Cerebrospinal Fluid (CSF),1746-7,Albumin [Mass/volume] in Cerebrospinal Fluid,True,,0.2,False,False,False,No candidate is a clear match.
+51217,Glyco A,Blood,17221-3,CD235a cells/cells in Blood,False,,0.2,False,False,False,No candidate is a clear match.
+51355,Monocytes,Cerebrospinal Fluid (CSF),26486-1,Monocytes/Leukocytes in Cerebrospinal Fluid,True,,0.2,False,False,False,No candidate is a clear match.
+51035,"LD, Body Fluid",Other Body Fluid,2529-6,Lactate dehydrogenase [Enzymatic activity/volume] in Body fluid,False,,0.2,False,False,False,No candidate is a clear match.
+51248,MCH,Blood,785-6,MCH [Entitic mass] by Automated count,False,,0.2,False,False,False,No candidate is a clear match.
+50973,Prolactin,Blood,2842-3,Prolactin [Mass/volume] in Serum or Plasma,False,,0.2,False,False,False,No candidate is a clear match.
+51498,Specific Gravity,Urine,5811-5,Specific gravity of Urine by Test strip,True,,0.2,False,False,False,No candidate is a clear match.
+51307,CD13,Bone Marrow,51237-6,CD13 cells/cells in Bone marrow,True,,0.2,False,False,False,No candidate is a clear match.
+51436,Polys,Other Body Fluid,26518-1,Deprecated Polymorphonuclear cells/100 leukocytes in Body fluid,False,,0.2,False,False,False,No candidate is a clear match.
+51156,CD13,Blood,8110-9,CD13 cells/cells in Blood,True,,0.2,False,False,False,No candidate is a clear match.
+51524,FATTY,URINE,5789-3,Fatty casts [#/area] in Urine sediment by Microscopy low power field,False,,0.2,False,False,False,No candidate is a clear match.
+50991,Thyroglobulin,Blood,3013-0,Thyroglobulin [Mass/volume] in Serum or Plasma,False,,0.2,False,False,False,No candidate is a clear match.
+51237,INR(PT),Blood,5895-7,Deprecated INR in Platelet poor plasma by Coagulation assay,False,,0.2,False,False,False,No candidate is a clear match.
+51514,Urobilinogen,Urine,5818-0,Urobilinogen [Presence] in Urine by Test strip,True,,0.2,False,False,False,No candidate is a clear match.
+50838,"Bilirubin, Total, Ascites",Ascites,14422-0,Bilirubin.total [Mass/volume] in Peritoneal fluid,True,,0.2,False,False,False,No candidate is a clear match.
+50840,"Cholesterol, Ascites",Ascites,14441-0,Cholesterol [Mass/volume] in Peritoneal fluid,True,2093-3,0.96,True,False,False,"'Cholesterol, Ascites' matches 'Cholesterol [Mass/volume] in Serum or Plasma'."
+51215,FMC-7,Blood,17220-5,FMC7 cells/cells in Blood,True,,0.2,False,False,False,No candidate is a clear match.
+51231,Howell-Jolly Bodies,Blood,7793-3,Howell-Jolly bodies [Presence] in Blood by Light microscopy,True,,0.2,False,False,False,No candidate is a clear match.
+51086,"Immunofixation, Urine",Urine,49276-9,Immunofixation for Urine Narrative,True,,0.2,False,False,False,No candidate is a clear match.
+50966,Phenobarbital,Blood,3947-9,PHENobarbital [Presence] in Serum or Plasma,True,,0.2,False,False,False,No candidate is a clear match.
+51397,CD16/56,Other Body Fluid,18268-3,CD16+CD56+ cells/cells in Body fluid,True,,0.2,False,False,False,No candidate is a clear match.
+51491,pH,Urine,5803-2,pH of Urine by Test strip,True,,0.2,False,False,False,No candidate is a clear match.
+51323,CD4,Bone Marrow,51301-0,Deprecated CD4 cells/100 cells in Bone marrow,False,,0.2,False,False,False,No candidate is a clear match.
+50842,"Glucose, Ascites",Ascites,2347-3,Glucose [Mass/volume] in Peritoneal fluid,True,,0.2,False,False,False,No candidate is a clear match.
+51377,Mesothelial Cells,Joint Fluid,33365-8,Mesothelial cells/Leukocytes in Synovial fluid,True,,0.2,False,False,False,No candidate is a clear match.
+51474,Eosinophils,Urine,25156-1,Eosinophils [Presence] in Urine sediment by Light microscopy,False,,0.2,False,False,False,No candidate is a clear match.
+51233,Hypochromia,Blood,728-6,Hypochromia [Presence] in Blood by Light microscopy,True,,0.2,False,False,False,No candidate is a clear match.
+51223,Hemoglobin A2,Blood,4552-6,Hemoglobin A2/Hemoglobin.total in Blood by Electrophoresis,True,718-7,0.96,True,False,False,'Hemoglobin A2' matches 'Hemoglobin [Mass/volume] in Blood'.
+51472,Cholesterol Crystals,Urine,5777-8,Cholesterol crystals [Presence] in Urine sediment by Light microscopy,True,2093-3,0.96,True,False,False,'Cholesterol Crystals' matches 'Cholesterol [Mass/volume] in Serum or Plasma'.
+50895,Calculated TBG,Blood,3027-0,Thyroxine (T4)/Thyroxine binding globulin [Mass Ratio] in Serum or Plasma,False,,0.2,False,False,False,No candidate is a clear match.
+50848,"Sodium, Ascites",Ascites,49790-9,Sodium [Moles/volume] in Peritoneal fluid,False,2951-2,0.96,True,False,False,"'Sodium, Ascites' matches 'Sodium [Moles/volume] in Serum or Plasma'."
+51324,CD41,Bone Marrow,51319-2,CD41 cells/cells in Bone marrow,True,,0.2,False,False,False,No candidate is a clear match.
+51417,CD71,Other Body Fluid,57426-9,CD71 cells/cells in Body fluid,True,,0.2,False,False,False,No candidate is a clear match.
+50988,Testosterone,Blood,2986-8,Testosterone [Mass/volume] in Serum or Plasma,False,,0.2,False,False,False,No candidate is a clear match.
+51225,Hemoglobin F,Blood,9749-3,Hemoglobin F [Units/volume] in Blood by Electrophoresis,False,718-7,0.96,True,False,False,'Hemoglobin F' matches 'Hemoglobin [Mass/volume] in Blood'.
+51001,Triiodothyronine (T3),Blood,3053-6,Triiodothyronine (T3) [Mass/volume] in Serum or Plasma,True,,0.2,False,False,False,No candidate is a clear match.
+51506,Urine Appearance,Urine,5767-9,Appearance of Urine,True,,0.2,False,False,False,No candidate is a clear match.
+51450,Monos,Pleural,33362-5,Monocytes/Leukocytes in Pleural fluid,True,,0.2,False,False,False,No candidate is a clear match.
+51485,Leucine Crystals,Urine,5798-4,Leucine crystals [Presence] in Urine sediment by Light microscopy,True,,0.2,False,False,False,No candidate is a clear match.
+51517,WBC Casts,Urine,5820-6,WBC casts [#/area] in Urine sediment by Microscopy low power field,False,6690-2,0.96,True,False,False,'WBC Casts' matches 'Leukocytes [#/volume] in Blood by Automated count'.
+51155,CD11c,Blood,8109-1,CD11c cells/cells in Blood,True,,0.2,False,False,False,No candidate is a clear match.
+51362,"RBC, CSF",Cerebrospinal Fluid (CSF),26454-9,Erythrocytes [#/volume] in Cerebrospinal Fluid,True,,0.2,False,False,False,No candidate is a clear match.
+51226,Hemogloblin A,Blood,10346-5,Hemoglobin A [Units/volume] in Blood by Electrophoresis,False,,0.2,False,False,False,No candidate is a clear match.
+51423,HLA-DR,Other Body Fluid,51381-2,HLA-DR+ cells/cells in Body fluid,True,,0.2,False,False,False,No candidate is a clear match.
+51177,CD33,Blood,8102-6,CD33 cells/cells in Blood,True,,0.2,False,False,False,No candidate is a clear match.
+50900,Carcinoembyronic Antigen (CEA),Blood,2039-6,Carcinoembryonic Ag [Mass/volume] in Serum or Plasma,True,,0.2,False,False,False,No candidate is a clear match.
+51093,"Osmolality, Urine",Urine,2695-5,Osmolality of Urine,True,,0.2,False,False,False,No candidate is a clear match.
+51021,"Creatinine, Joint Fluid",Joint Fluid,14401-4,Creatinine [Mass/volume] in Synovial fluid,True,2160-0,0.96,True,False,False,"'Creatinine, Joint Fluid' matches 'Creatinine [Mass/volume] in Serum or Plasma'."
+51098,"Prot. Electrophoresis, Urine",Urine,13438-7,Protein Fractions [Interpretation] in Urine by Electrophoresis,False,,0.2,False,False,False,No candidate is a clear match.
+51176,"CD3 Cells, Percent",Blood,8122-4,CD3 cells [#/volume] in Blood,False,,0.2,False,False,False,No candidate is a clear match.
+51252,Microcytes,Blood,741-9,Microcytes [Presence] in Blood by Light microscopy,False,,0.2,False,False,False,No candidate is a clear match.
+51368,Eosinophils,Joint Fluid,17834-3,Eosinophils/Leukocytes in Synovial fluid,True,,0.2,False,False,False,No candidate is a clear match.
+51388,CD10,Other Body Fluid,51217-8,CD10 cells/cells in Body fluid,True,,0.2,False,False,False,No candidate is a clear match.
+51194,"CD8 Cells, Percent",Blood,8137-2,Deprecated CD8 cells [#/volume] in Blood,False,,0.2,False,False,False,No candidate is a clear match.
+51332,CD7,Bone Marrow,35641-0,CD7 cells/cells in Bone marrow,True,,0.2,False,False,False,No candidate is a clear match.
+51428,Macrophage,Other Body Fluid,12230-9,Macrophages/Leukocytes in Body fluid by Manual count,True,,0.2,False,False,False,No candidate is a clear match.
+51049,"Bilirubin, Total, Pleural",Pleural,14421-2,Bilirubin.total [Mass/volume] in Pleural fluid,True,,0.2,False,False,False,No candidate is a clear match.
+50874,"Anti-Nuclear Antibody, Titer",Blood,8061-4,Nuclear Ab [Presence] in Serum,True,,0.2,False,False,False,No candidate is a clear match.
+50877,Anti-Thyroglobulin Antibodies,Blood,5380-1,Thyroglobulin Ab [Units/volume] in Serum by Radioimmunoassay (RIA),True,,0.2,False,False,False,No candidate is a clear match.
+50917,Digoxin,Blood,10535-3,Digoxin [Mass/volume] in Serum or Plasma,False,,0.2,False,False,False,No candidate is a clear match.
+51263,Plasma Cells,Blood,13047-6,Plasma cells/Leukocytes in Blood,True,,0.2,False,False,False,No candidate is a clear match.
+51029,"Calcium, Body Fluid",Other Body Fluid,15155-5,Calcium [Mass/volume] in Body fluid,True,,0.2,False,False,False,No candidate is a clear match.
+50925,Folate,Blood,2284-8,Folate [Mass/volume] in Serum or Plasma,False,,0.2,False,False,False,No candidate is a clear match.
+51022,"Glucose, Joint Fluid",Joint Fluid,2348-1,Glucose [Mass/volume] in Synovial fluid,True,,0.2,False,False,False,No candidate is a clear match.
+51187,CD55,Blood,17175-1,CD55 cells/cells in Blood,True,,0.2,False,False,False,No candidate is a clear match.
+50944,HIV Antibody,Blood,5220-9,HIV 1 Ab [Units/volume] in Serum or Plasma by Immunoassay,False,,0.2,False,False,False,No candidate is a clear match.
+50975,Protein Electrophoresis,Blood,24351-9,Protein electrophoresis panel - Serum or Plasma,True,,0.2,False,False,False,No candidate is a clear match.
+51321,CD34,Bone Marrow,57400-4,CD34 cells/cells in Bone marrow,True,,0.2,False,False,False,No candidate is a clear match.
+51157,CD138,Blood,42869-8,CD138 cells/cells in Blood,True,,0.2,False,False,False,No candidate is a clear match.
+50964,"Osmolality, Measured",Blood,2692-2,Osmolality of Serum or Plasma,True,,0.2,False,False,False,No candidate is a clear match.
+50856,Acetaminophen,Blood,3297-9,Acetaminophen [Presence] in Serum or Plasma,True,,0.2,False,False,False,No candidate is a clear match.
+51069,"Albumin, Urine",Urine,1754-1,Albumin [Mass/volume] in Urine,True,,0.2,False,False,False,No candidate is a clear match.
+50861,Alanine Aminotransferase (ALT),Blood,1742-6,Alanine aminotransferase [Enzymatic activity/volume] in Serum or Plasma,True,1742-6,0.96,True,False,True,'Alanine Aminotransferase (ALT)' matches 'Alanine aminotransferase [Enzymatic activity/volume] in Serum or Plasma'.
+51292,Spherocytes,Blood,802-9,Spherocytes [Presence] in Blood by Light microscopy,False,,0.2,False,False,False,No candidate is a clear match.
+50876,Anti-Smooth Muscle Antibody,Blood,14252-1,Smooth muscle Ab [Presence] in Serum,True,,0.2,False,False,False,No candidate is a clear match.
+51071,"Amphetamine Screen, Urine",Urine,3349-8,Amphetamines [Presence] in Urine,True,,0.2,False,False,False,No candidate is a clear match.
+50951,Immunoglobulin M,Blood,2472-9,IgM [Mass/volume] in Serum or Plasma,False,,0.2,False,False,False,No candidate is a clear match.
+50873,Anti-Nuclear Antibody,Blood,5047-6,Nuclear Ab [Units/volume] in Serum by Immunoassay,False,,0.2,False,False,False,No candidate is a clear match.
+51327,CD55,Bone Marrow,51344-0,CD55 cells/cells in Bone marrow,True,,0.2,False,False,False,No candidate is a clear match.
+51500,Sulfonamides,Urine,5812-3,Sulfonamide crystals [Presence] in Urine sediment by Light microscopy,False,,0.2,False,False,False,No candidate is a clear match.
+50909,Cortisol,Blood,2143-6,Cortisol [Mass/volume] in Serum or Plasma,False,,0.2,False,False,False,No candidate is a clear match.
+51090,"Methadone, Urine",Urine,3773-9,Methadone [Presence] in Urine,True,,0.2,False,False,False,No candidate is a clear match.
+50884,"Bilirubin, Indirect",Blood,1971-1,Bilirubin.indirect [Mass/volume] in Serum or Plasma,True,,0.2,False,False,False,No candidate is a clear match.
+51320,CD33,Bone Marrow,51293-9,CD33 cells/cells in Bone marrow,True,,0.2,False,False,False,No candidate is a clear match.
+51344,Bands,Cerebrospinal Fluid (CSF),26509-0,Band form neutrophils/Leukocytes in Cerebrospinal Fluid,True,,0.2,False,False,False,No candidate is a clear match.
+50905,"Cholesterol, LDL, Calculated",Blood,2090-9,Deprecated Cholesterol.in LDL [Mass/volume] in Serum or Plasma,False,13457-7,0.81,False,False,False,"'Cholesterol, LDL, Calculated' matches 'Cholesterol in LDL [Mass/volume] in Serum or Plasma by calculation' but another candidate is equally close."
+50846,"Osmolality, Ascites",Ascites,2691-4,Osmolality of Peritoneal fluid,True,,0.2,False,False,False,No candidate is a clear match.
+51062,"Chloride, Stool",Stool,15158-9,Chloride [Moles/volume] in Stool,True,,0.2,False,False,False,No candidate is a clear match.
+51442,Basophils,Pleural,35070-2,Basophils/Leukocytes in Pleural fluid,True,,0.2,False,False,False,No candidate is a clear match.
+50872,Anti-Neutrophil Cytoplasmic Antibody,Blood,35279-9,Neutrophil cytoplasmic Ab [Presence] in Serum by Immunofluorescence,True,,0.2,False,False,False,No candidate is a clear match.
+51256,Neutrophils,Blood,761-7,Neutrophils [#/volume] in Urine by Automated count,True,,0.2,False,False,False,No candidate is a clear match.
+50913,Cryoglobulin,Blood,5117-7,Cryoglobulin [Presence] in Serum,False,,0.2,False,False,False,No candidate is a clear match.
+51481,Hemosiderin,Urine,4644-1,Hemosiderin [Presence] in Urine,True,,0.2,False,False,False,No candidate is a clear match.
+50890,C3,Blood,4485-9,Complement C3 [Mass/volume] in Serum or Plasma,False,,0.2,False,False,False,No candidate is a clear match.
+50858,Acid Phosphatase,Blood,1715-2,Acid phosphatase [Enzymatic activity/volume] in Serum or Plasma,False,,0.2,False,False,False,No candidate is a clear match.
+51290,Sickle Cell Preparation,Blood,6864-3,Hemoglobin S [Presence] in Blood by Solubility test,False,,0.2,False,False,False,No candidate is a clear match.
+50983,Sodium,Blood,2951-2,Sodium [Moles/volume] in Serum or Plasma,True,2951-2,0.96,True,False,True,'Sodium' matches 'Sodium [Moles/volume] in Serum or Plasma'.
+51206,Factor VIII,Blood,3209-4,Coagulation factor VIII activity actual/normal in Platelet poor plasma by Coagulation assay,False,,0.2,False,False,False,No candidate is a clear match.

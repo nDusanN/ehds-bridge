@@ -110,6 +110,20 @@ def output():
     return {"run_id": run["id"], "bundles": run["bundles"], "validation": run["validation"], "metrics": run["metrics"]}
 
 
+@app.get("/fhir/Patient/{patient_id}/$summary")
+def ips_summary(patient_id: str):
+    """IPS $summary operation: Patient Summary Bundle built from confirmed rules only (no LLM)."""
+    p = orchestrator.Pipeline(allow_llm=False)
+    p.analyze()
+    bundles, validations, _ = p.build()
+    if patient_id not in {str(k) for k in bundles}:
+        raise HTTPException(404, "patient not found")
+    pid = next(k for k in bundles if str(k) == patient_id)
+    if not validations[pid]["valid"]:
+        raise HTTPException(422, {"message": "Bundle not final", "issues": validations[pid]["errors"]})
+    return JSONResponse(bundles[pid], media_type="application/fhir+json")
+
+
 @app.get("/api/terminology/search")
 def term_search(system: str, text: str, k: int = 8):
     return tools.search_terminology(system, text, k)

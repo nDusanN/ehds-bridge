@@ -40,6 +40,16 @@ def load_bench_terminology(names_csv: Path):
     return rows
 
 
+def specimen_hint(fluid: str, category: str) -> str:
+    """Domain rule: lab dictionaries say 'Blood' for chemistry that LOINC names 'Serum or Plasma'."""
+    f, c = fluid.lower(), category.lower()
+    if f == "blood" and c == "chemistry":
+        return "Serum or Plasma"
+    if f == "blood" and c == "blood gas":
+        return "Arterial blood"
+    return fluid
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--labitems", default=str(HERE / "data" / "D_LABITEMS.csv"))
@@ -65,7 +75,7 @@ def main():
     llm.mode = a.mode
     res, t0 = [], time.time()
     for i, r in enumerate(gt_items, 1):
-        query = f"{r['label']} {r['fluid']}"
+        query = f"{r['label']} {specimen_hint(r['fluid'], r['category'])}"
         cands = terminology.search_terminology("loinc-bench", query, k=a.k)
         in_cands = any(c["code"] == r["loinc_code"] for c in cands)
         ctx = {"source_table": "d_labitems", "source_column": "label", "source_value": r["label"],

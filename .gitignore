@@ -4,3 +4,5 @@ backend/data/bridge.sqlite
 backend/data/out/
 tools/*.jar
 .pytest_cache/
+backend/data/index/
+benchmark/data/

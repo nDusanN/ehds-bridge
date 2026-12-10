@@ -10,7 +10,7 @@ import httpx
 
 HERE = Path(__file__).resolve().parent
 labitems = Path(sys.argv[1] if len(sys.argv) > 1 else HERE / "data" / "D_LABITEMS.csv")
-codes = sorted({r["LOINC_CODE"] for r in csv.DictReader(open(labitems, encoding="utf-8")) if r.get("LOINC_CODE")})
+codes = sorted({(r.get("loinc_code") or r.get("LOINC_CODE")) for r in csv.DictReader(open(labitems, encoding="utf-8")) if (r.get("loinc_code") or r.get("LOINC_CODE"))})
 out = HERE / "data" / "loinc_names.csv"
 done = {}
 if out.exists():
