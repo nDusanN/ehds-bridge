@@ -161,3 +161,12 @@ Najveći rizik je da zvuči kao „još jedan FHIR konverter“. Zato u svakoj r
 | 9 Zatvaranje | 2:50–3:00 | „AI koji uči, pa se povuče.“ |
 
 **Format:** prezentacija uživo, sa **snimkom proizvoda ugrađenim na slajdu 6**. Ceo pitch kao video ne preporučujem: žiri boduje vas, a uživo deluje jače. Snimak je ujedno osiguranje ako demo uživo zakaže.
+
+---
+
+## 6. Tačne brojke za pitanja (benchmark/results/mimic_ollama_150_summary.json)
+
+- Skup: **MIMIC-III Clinical Database Demo v1.4** (otvoren pristup, bez DUA), samo rečnik `D_LABITEMS`, **bez podataka pacijenata**.
+- Qwen2.5-32B, 150 nasumičnih stavki, leksička pretraga: model odgovara u **80,7 %** slučajeva (u **19 %** kaže „ne znam“ → čovek), tačno kad odgovori **93,4 %**, tačno ukupno **75,3 %**, izmišljenih kodova **0**.
+- Hibridna (bge-m3) pretraga podigla je pronalaženje kandidata sa 83 % na **93,5 %** (na svih 585). Procena ukupno: 93,5 % × 90,4 % ≈ **84 %**. Kombinacija hibrid + LLM nije izmerena od početka do kraja.
+- Lekovi i dijagnoze nisu izmereni; srpski podaci nisu izmereni → „zato tražimo pilot“.
