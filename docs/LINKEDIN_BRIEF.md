@@ -40,6 +40,15 @@ Posle podešavanja sistem radi **samo na pravilima**: u produkciji AI ne vidi ni
 - **Vrednost:** uvođenje nove bolnice sa ~45 na ~9 dana (naša procena), uz pravila koja se ponovo koriste na svakoj sledećoj instalaciji.
 - **Privatnost:** sve radi kod proizvođača; za mapiranje šifri nisu potrebni podaci pacijenata, nego samo spisak lokalnih šifri.
 
+### Jedan motor, mnogo tržišta
+
+Sistem je izuzetno svestran i univerzalan: bilo koji neujednačen medicinski zapis pretvara u standardan, validiran FHIR dokument, sa poreklom svake vrednosti. Migracija na EHDS standard je prvi slučaj upotrebe, ne jedini.
+
+- **Zdravstveni turizam:** Turska je 2024. zaradila oko **3 milijarde dolara** od oko **1,5 miliona** stranih pacijenata (Ministarstvo trgovine Turske). Dokumentacija stiže iz desetina zemalja, u različitim formatima i šiframa. EHDS Bridge je jedan ulazni tok: svaki zapis postaje standardan sažetak pacijenta pre nego što pacijent stigne.
+- **Turizam vantelesne oplodnje (VTO):** Španija i Češka su vodeće evropske destinacije. U Češkoj je oko **trećina VTO ciklusa** za strane parove, a globalno tržište je oko **1,6 milijardi dolara** (2024, Grand View Research). Klinici treba struktuirana istorija iz matične klinike pacijenta, na bilo kom jeziku i u bilo kom formatu.
+- **Kliničke studije:** u studiji faze III u onkologiji prikupi se oko **10.000 podataka po pacijentu**, uglavnom ručnim prepisivanjem iz bolničkog kartona. **Više od polovine** podataka se duplira između bolničkog i istraživačkog sistema. Automatski prenos štedi procenjeno **oko 15.000 dolara po pacijentu** (Applied Clinical Trials). Kod nas svaka vrednost ima doslovan citat izvora, što je ugrađena provera izvornih podataka.
+- **Putna osiguranja:** osiguravaču kod lečenja u inostranstvu treba istorija pacijenta iz matične bolnice, brzo i čitljivo. Model **plaćanja po izveštaju**: kodiran, validiran sažetak pacijenta iz matične bolnice, po slučaju.
+
 ## Testiranje
 
 - **Stvarni bolnički podaci:** MIMIC-III (javni demo skup), lab rečnik bolnice: 585 lab testova sa LOINC kodovima koje su dodelili stručnjaci.
